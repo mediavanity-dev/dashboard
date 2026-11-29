@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T19:24:40.298Z",
+ "generatedAt": "2026-11-29T01:44:54.054Z",
  "owner": {
   "login": "mediavanity-dev",
   "url": "https://github.com/mediavanity-dev",
@@ -17,9 +17,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 1,
-    "pushedAt": "2026-11-28T19:03:36Z",
+    "pushedAt": "2026-11-29T01:19:49Z",
     "createdAt": "2026-10-31T17:03:54Z",
-    "sizeKB": 357
+    "sizeKB": 365
    },
    "site": {
     "url": "https://dailygeographer.com/",
@@ -31,7 +31,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 101
+     "ms": 112
     }
    },
    "workflows": [
@@ -55,8 +55,8 @@
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "at": "2026-11-28T18:57:26Z",
-      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/46178609451"
+      "at": "2026-11-29T01:16:30Z",
+      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/46210405621"
      }
     }
    ],
@@ -238,6 +238,197 @@
   },
   {
    "repo": {
+    "name": "chord-changes-support",
+    "url": "https://github.com/mediavanity-dev/chord-changes-support",
+    "description": "Support and privacy pages for the Chord Changes app",
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-11-29T01:02:18Z",
+    "createdAt": "2026-11-29T00:59:21Z",
+    "sizeKB": 0
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/chord-changes-support/",
+    "domain": null,
+    "https": true,
+    "buildType": "legacy",
+    "buildStatus": "built",
+    "builtAt": "2026-11-29T01:02:52Z",
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 47
+    }
+   },
+   "workflows": [
+    {
+     "name": "pages-build-deployment",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/chord-changes-support/actions/workflows/pages/pages-build-deployment",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "at": "2026-11-29T01:02:20Z",
+      "url": "https://github.com/mediavanity-dev/chord-changes-support/actions/runs/46209274412"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-11-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-24",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-25",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-26",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-27",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-28",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-11-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-24",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-25",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-26",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-27",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-28",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "referrers": [],
+    "paths": []
+   }
+  },
+  {
+   "repo": {
     "name": "dashboard",
     "url": "https://github.com/mediavanity-dev/dashboard",
     "description": null,
@@ -247,9 +438,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 0,
-    "pushedAt": "2026-11-28T13:29:05Z",
+    "pushedAt": "2026-11-28T19:24:41Z",
     "createdAt": "2026-11-04T00:14:03Z",
-    "sizeKB": 276
+    "sizeKB": 277
    },
    "site": {
     "url": "https://mediavanity-dev.github.io/dashboard/",
@@ -261,7 +452,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 58
+     "ms": 57
     }
    },
    "workflows": [
@@ -273,8 +464,8 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
-      "at": "2026-11-28T19:24:13Z",
-      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/46180991158"
+      "at": "2026-11-29T01:44:34Z",
+      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/46212570544"
      }
     }
    ],
@@ -452,7 +643,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 39
+     "ms": 49
     }
    },
    "workflows": [
@@ -696,7 +887,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 41
+     "ms": 50
     }
    },
    "workflows": [
@@ -887,7 +1078,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 74
+     "ms": 154
     }
    },
    "workflows": [
@@ -1102,7 +1293,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 38
+     "ms": 41
     }
    },
    "workflows": [
@@ -1484,7 +1675,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 88
+     "ms": 66
     }
    },
    "workflows": [
@@ -1675,7 +1866,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 95
+     "ms": 44
     }
    },
    "workflows": [
@@ -1866,7 +2057,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 102
+     "ms": 40
     }
    },
    "workflows": [
@@ -2313,7 +2504,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 38
+     "ms": 48
     }
    },
    "workflows": [
@@ -2695,7 +2886,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 40
+     "ms": 41
     }
    },
    "workflows": [
@@ -2886,7 +3077,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 59
+     "ms": 39
     }
    },
    "workflows": [
@@ -3077,7 +3268,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 61
+     "ms": 84
     }
    },
    "workflows": [
@@ -3268,7 +3459,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 41
+     "ms": 47
     }
    },
    "workflows": [
@@ -3459,7 +3650,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 43
+     "ms": 75
     }
    },
    "workflows": [
@@ -3667,7 +3858,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 120
+     "ms": 45
     }
    },
    "workflows": [
@@ -3858,7 +4049,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 60
+     "ms": 143
     }
    },
    "workflows": [
