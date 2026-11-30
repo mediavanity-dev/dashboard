@@ -391,6 +391,12 @@
    "viewUniques": 0,
    "clones": 16,
    "cloneUniques": 8
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 34,
+   "cloneUniques": 15
   }
  },
  "standards": {
@@ -791,6 +797,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "dashboard": {
@@ -1021,6 +1033,12 @@
    "viewUniques": 0,
    "clones": 75,
    "cloneUniques": 30
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 4,
+   "cloneUniques": 1
   }
  },
  "chordshapes": {
@@ -1247,6 +1265,12 @@
    "cloneUniques": 0
   },
   "2026-11-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-11-29": {
    "views": 0,
    "viewUniques": 0,
    "clones": 0,
@@ -1659,6 +1683,12 @@
    "viewUniques": 0,
    "clones": 3,
    "cloneUniques": 3
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
+   "cloneUniques": 1
   }
  },
  "OpenWorld": {
@@ -1889,6 +1919,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "wholeguitar": {
@@ -2119,6 +2155,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "alchemy-app": {
@@ -2295,6 +2337,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "ask-the-potato": {
@@ -2461,6 +2509,12 @@
    "cloneUniques": 0
   },
   "2026-11-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-11-29": {
    "views": 0,
    "viewUniques": 0,
    "clones": 0,
@@ -2775,6 +2829,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "grandparents-pregnancy-tracker-support": {
@@ -2921,6 +2981,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "EarthRacer": {
@@ -3061,6 +3127,12 @@
    "viewUniques": 0,
    "clones": 86,
    "cloneUniques": 23
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 55,
+   "cloneUniques": 18
   }
  },
  "openearth-app": {
@@ -3201,6 +3273,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "earthracer-app": {
@@ -3317,6 +3395,12 @@
    "viewUniques": 0,
    "clones": 4,
    "cloneUniques": 3
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "oil-change-log-support": {
@@ -3427,6 +3511,12 @@
    "viewUniques": 0,
    "clones": 2,
    "cloneUniques": 2
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "supervised-driving-log-support": {
@@ -3635,6 +3725,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "dementia-day-clock-support": {
@@ -3739,6 +3835,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "quiet-voice-support": {
@@ -3843,6 +3945,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-11-29": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "chord-changes-support": {
@@ -3927,8 +4035,8 @@
   "2026-11-29": {
    "views": 0,
    "viewUniques": 0,
-   "clones": 0,
-   "cloneUniques": 0
+   "clones": 19,
+   "cloneUniques": 14
   },
   "2026-11-30": {
    "views": 0,
