@@ -6,7 +6,7 @@ One page with the status and traffic of every public repo on `mediavanity-dev`, 
 
 | What | Where |
 |---|---|
-| Code (local) | `C:\Users\media\Desktop\dans stuff\Development\Dashboard` |
+| Code (local) | `C:\Users\media\Desktop\dans stuff\Development\TOOL_Dashboard` |
 | Code (GitHub) | https://github.com/mediavanity-dev/dashboard (public, account `mediavanity-dev`) |
 | Hosting | GitHub Pages, deployed by GitHub Actions |
 
