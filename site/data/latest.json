@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T13:50:14.981Z",
+ "generatedAt": "2026-11-30T19:33:32.523Z",
  "owner": {
   "login": "mediavanity-dev",
   "url": "https://github.com/mediavanity-dev",
@@ -17,9 +17,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 1,
-    "pushedAt": "2026-11-30T13:35:29Z",
+    "pushedAt": "2026-11-30T19:20:09Z",
     "createdAt": "2026-10-31T17:03:54Z",
-    "sizeKB": 373
+    "sizeKB": 374
    },
    "site": {
     "url": "https://dailygeographer.com/",
@@ -31,7 +31,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 213
+     "ms": 133
     }
    },
    "workflows": [
@@ -55,8 +55,8 @@
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "at": "2026-11-30T13:26:55Z",
-      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/46428492662"
+      "at": "2026-11-30T19:13:55Z",
+      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/46492935027"
      }
     }
    ],
@@ -211,6 +211,197 @@
   },
   {
    "repo": {
+    "name": "grandparents-pregnancy-tracker-support",
+    "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support",
+    "description": "Support and privacy pages for the Grandparents Pregnancy Tracker iPhone app",
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-11-30T18:29:05Z",
+    "createdAt": "2026-11-18T17:56:15Z",
+    "sizeKB": 5
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/grandparents-pregnancy-tracker-support/",
+    "domain": null,
+    "https": true,
+    "buildType": "legacy",
+    "buildStatus": "built",
+    "builtAt": "2026-11-30T18:29:40Z",
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 54
+    }
+   },
+   "workflows": [
+    {
+     "name": "pages-build-deployment",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support/actions/workflows/pages/pages-build-deployment",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "at": "2026-11-30T18:29:07Z",
+      "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support/actions/runs/46484790400"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-11-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-24",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-25",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-26",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-27",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-28",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-11-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-18",
+      "count": 15,
+      "uniques": 11
+     },
+     {
+      "date": "2026-11-19",
+      "count": 2,
+      "uniques": 2
+     },
+     {
+      "date": "2026-11-20",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-11-21",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-11-22",
+      "count": 2,
+      "uniques": 2
+     },
+     {
+      "date": "2026-11-23",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-11-24",
+      "count": 18,
+      "uniques": 13
+     },
+     {
+      "date": "2026-11-25",
+      "count": 7,
+      "uniques": 3
+     },
+     {
+      "date": "2026-11-26",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-27",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-11-28",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "referrers": [],
+    "paths": []
+   }
+  },
+  {
+   "repo": {
     "name": "dashboard",
     "url": "https://github.com/mediavanity-dev/dashboard",
     "description": null,
@@ -220,9 +411,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 0,
-    "pushedAt": "2026-11-30T08:08:53Z",
+    "pushedAt": "2026-11-30T13:50:16Z",
     "createdAt": "2026-11-04T00:14:03Z",
-    "sizeKB": 155
+    "sizeKB": 156
    },
    "site": {
     "url": "https://mediavanity-dev.github.io/dashboard/",
@@ -234,7 +425,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 123
+     "ms": 214
     }
    },
    "workflows": [
@@ -246,8 +437,8 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
-      "at": "2026-11-30T13:49:42Z",
-      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/46432367060"
+      "at": "2026-11-30T19:33:04Z",
+      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/46496443845"
      }
     }
    ],
@@ -425,7 +616,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 124
+     "ms": 162
     }
    },
    "workflows": [
@@ -669,7 +860,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 136
+     "ms": 45
     }
    },
    "workflows": [
@@ -860,7 +1051,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 164
+     "ms": 60
     }
    },
    "workflows": [
@@ -1051,7 +1242,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 250
+     "ms": 110
     }
    },
    "workflows": [
@@ -1266,7 +1457,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 373
+     "ms": 67
     }
    },
    "workflows": [
@@ -1285,11 +1476,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-11-15",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-11-16",
       "count": 0,
@@ -1354,14 +1540,14 @@
       "date": "2026-11-28",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-11-15",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-11-16",
       "count": 0,
@@ -1426,6 +1612,11 @@
       "date": "2026-11-28",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-11-29",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -1457,7 +1648,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 118
+     "ms": 56
     }
    },
    "workflows": [
@@ -1648,7 +1839,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 161
+     "ms": 92
     }
    },
    "workflows": [
@@ -1839,7 +2030,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 138
+     "ms": 93
     }
    },
    "workflows": [
@@ -2030,7 +2221,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 119
+     "ms": 45
     }
    },
    "workflows": [
@@ -2221,7 +2412,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 131
+     "ms": 72
     }
    },
    "workflows": [
@@ -2477,7 +2668,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 112
+     "ms": 60
     }
    },
    "workflows": [
@@ -2645,197 +2836,6 @@
   },
   {
    "repo": {
-    "name": "grandparents-pregnancy-tracker-support",
-    "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support",
-    "description": "Support and privacy pages for the Grandparents Pregnancy Tracker iPhone app",
-    "private": false,
-    "language": "HTML",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 0,
-    "pushedAt": "2026-11-24T04:01:22Z",
-    "createdAt": "2026-11-18T17:56:15Z",
-    "sizeKB": 3
-   },
-   "site": {
-    "url": "https://mediavanity-dev.github.io/grandparents-pregnancy-tracker-support/",
-    "domain": null,
-    "https": true,
-    "buildType": "legacy",
-    "buildStatus": "built",
-    "builtAt": "2026-11-24T04:02:37Z",
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 116
-    }
-   },
-   "workflows": [
-    {
-     "name": "pages-build-deployment",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support/actions/workflows/pages/pages-build-deployment",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "dynamic",
-      "at": "2026-11-24T04:01:23Z",
-      "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support/actions/runs/45323468239"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-11-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-18",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-21",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-22",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-23",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-24",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-25",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-26",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-27",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-28",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-29",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-11-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-18",
-      "count": 15,
-      "uniques": 11
-     },
-     {
-      "date": "2026-11-19",
-      "count": 2,
-      "uniques": 2
-     },
-     {
-      "date": "2026-11-20",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-11-21",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-11-22",
-      "count": 2,
-      "uniques": 2
-     },
-     {
-      "date": "2026-11-23",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-11-24",
-      "count": 18,
-      "uniques": 13
-     },
-     {
-      "date": "2026-11-25",
-      "count": 7,
-      "uniques": 3
-     },
-     {
-      "date": "2026-11-26",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-27",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-11-28",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-11-29",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "referrers": [],
-    "paths": []
-   }
-  },
-  {
-   "repo": {
     "name": "standards-support",
     "url": "https://github.com/mediavanity-dev/standards-support",
     "description": "Support and privacy pages for Standards: Jazz Chord Charts (iOS)",
@@ -2859,7 +2859,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 122
+     "ms": 64
     }
    },
    "workflows": [
@@ -2878,11 +2878,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-11-15",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-11-16",
       "count": 0,
@@ -2947,14 +2942,14 @@
       "date": "2026-11-28",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-11-15",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-11-16",
       "count": 21,
@@ -3019,6 +3014,11 @@
       "date": "2026-11-28",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "referrers": [],
@@ -3050,7 +3050,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 167
+     "ms": 111
     }
    },
    "workflows": [
@@ -3241,7 +3241,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 140
+     "ms": 182
     }
    },
    "workflows": [
@@ -3432,7 +3432,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 107
+     "ms": 59
     }
    },
    "workflows": [
@@ -3623,7 +3623,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 116
+     "ms": 58
     }
    },
    "workflows": [
@@ -3814,7 +3814,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 307
+     "ms": 67
     }
    },
    "workflows": [
@@ -4005,7 +4005,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 214
+     "ms": 134
     }
    },
    "workflows": [
