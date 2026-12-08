@@ -1,11 +1,202 @@
 {
- "generatedAt": "2026-12-07T17:52:05.780Z",
+ "generatedAt": "2026-12-08T02:23:51.289Z",
  "owner": {
   "login": "mediavanity-dev",
   "url": "https://github.com/mediavanity-dev",
   "avatar": "https://avatars.githubusercontent.com/u/350796533?v=4"
  },
  "repos": [
+  {
+   "repo": {
+    "name": "progression-analyzer-app",
+    "url": "https://github.com/mediavanity-dev/progression-analyzer-app",
+    "description": "Support and privacy pages for Chord Progression Analyzer",
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-12-08T02:09:10Z",
+    "createdAt": "2026-12-08T02:09:04Z",
+    "sizeKB": 0
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/progression-analyzer-app/",
+    "domain": null,
+    "https": true,
+    "buildType": "legacy",
+    "buildStatus": "built",
+    "builtAt": "2026-12-08T02:09:51Z",
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 34
+    }
+   },
+   "workflows": [
+    {
+     "name": "pages-build-deployment",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/progression-analyzer-app/actions/workflows/pages/pages-build-deployment",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "at": "2026-12-08T02:09:13Z",
+      "url": "https://github.com/mediavanity-dev/progression-analyzer-app/actions/runs/47968466958"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-11-25",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-26",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-27",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-28",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-30",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-01",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-02",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-03",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-04",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-05",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-06",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-07",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-08",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-11-25",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-26",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-27",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-28",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-30",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-01",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-02",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-03",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-04",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-05",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-06",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-07",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-08",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "referrers": [],
+    "paths": []
+   }
+  },
   {
    "repo": {
     "name": "dailygeographer",
@@ -17,9 +208,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 1,
-    "pushedAt": "2026-12-07T08:03:11Z",
+    "pushedAt": "2026-12-08T02:01:37Z",
     "createdAt": "2026-10-31T17:03:54Z",
-    "sizeKB": 3592
+    "sizeKB": 3594
    },
    "site": {
     "url": "https://dailygeographer.com/",
@@ -31,7 +222,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 215
+     "ms": 104
     }
    },
    "workflows": [
@@ -79,8 +270,8 @@
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "at": "2026-12-07T07:58:30Z",
-      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/47776210319"
+      "at": "2026-12-08T01:54:56Z",
+      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/47966524010"
      }
     }
    ],
@@ -235,6 +426,394 @@
   },
   {
    "repo": {
+    "name": "sealkeeper-app",
+    "url": "https://github.com/mediavanity-dev/sealkeeper-app",
+    "description": null,
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-12-07T17:53:48Z",
+    "createdAt": "2026-12-03T02:18:44Z",
+    "sizeKB": 5547
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/sealkeeper-app/",
+    "domain": null,
+    "https": true,
+    "buildType": "legacy",
+    "buildStatus": "built",
+    "builtAt": "2026-12-07T17:54:22Z",
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 43
+    }
+   },
+   "workflows": [
+    {
+     "name": "pages-build-deployment",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/sealkeeper-app/actions/workflows/pages/pages-build-deployment",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "at": "2026-12-07T17:53:49Z",
+      "url": "https://github.com/mediavanity-dev/sealkeeper-app/actions/runs/47884216542"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-11-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-24",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-25",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-26",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-27",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-28",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-30",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-01",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-02",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-03",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-04",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-05",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-06",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-11-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-24",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-25",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-26",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-27",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-28",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-30",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-01",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-02",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-03",
+      "count": 32,
+      "uniques": 23
+     },
+     {
+      "date": "2026-12-04",
+      "count": 13,
+      "uniques": 11
+     },
+     {
+      "date": "2026-12-05",
+      "count": 2,
+      "uniques": 2
+     },
+     {
+      "date": "2026-12-06",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "referrers": [],
+    "paths": [
+     {
+      "path": "/mediavanity-dev/sealkeeper-app",
+      "count": 1,
+      "uniques": 1
+     }
+    ]
+   }
+  },
+  {
+   "repo": {
+    "name": "dashboard",
+    "url": "https://github.com/mediavanity-dev/dashboard",
+    "description": null,
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-12-07T17:52:07Z",
+    "createdAt": "2026-11-04T00:14:03Z",
+    "sizeKB": 176
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/dashboard/",
+    "domain": null,
+    "https": true,
+    "buildType": "workflow",
+    "buildStatus": null,
+    "builtAt": null,
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 60
+    }
+   },
+   "workflows": [
+    {
+     "name": "Update and deploy",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/dashboard/blob/main/.github/workflows/update.yml",
+     "run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "schedule",
+      "at": "2026-12-08T02:23:24Z",
+      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/47970404522"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-11-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-24",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-25",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-26",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-27",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-28",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-30",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-01",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-02",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-03",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-04",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-05",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-06",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-11-23",
+      "count": 49,
+      "uniques": 26
+     },
+     {
+      "date": "2026-11-24",
+      "count": 18,
+      "uniques": 9
+     },
+     {
+      "date": "2026-11-25",
+      "count": 32,
+      "uniques": 16
+     },
+     {
+      "date": "2026-11-26",
+      "count": 10,
+      "uniques": 4
+     },
+     {
+      "date": "2026-11-27",
+      "count": 47,
+      "uniques": 20
+     },
+     {
+      "date": "2026-11-28",
+      "count": 75,
+      "uniques": 30
+     },
+     {
+      "date": "2026-11-29",
+      "count": 4,
+      "uniques": 1
+     },
+     {
+      "date": "2026-11-30",
+      "count": 21,
+      "uniques": 11
+     },
+     {
+      "date": "2026-12-01",
+      "count": 16,
+      "uniques": 10
+     },
+     {
+      "date": "2026-12-02",
+      "count": 27,
+      "uniques": 17
+     },
+     {
+      "date": "2026-12-03",
+      "count": 3,
+      "uniques": 3
+     },
+     {
+      "date": "2026-12-04",
+      "count": 8,
+      "uniques": 8
+     },
+     {
+      "date": "2026-12-05",
+      "count": 3,
+      "uniques": 2
+     },
+     {
+      "date": "2026-12-06",
+      "count": 3,
+      "uniques": 1
+     }
+    ],
+    "referrers": [],
+    "paths": []
+   }
+  },
+  {
+   "repo": {
     "name": "EarthRacer",
     "url": "https://github.com/mediavanity-dev/EarthRacer",
     "description": "Drive, ride and sail the real Earth, built from open map data.",
@@ -258,7 +837,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 116
+     "ms": 51
     }
    },
    "workflows": [
@@ -474,203 +1053,6 @@
   },
   {
    "repo": {
-    "name": "sealkeeper-app",
-    "url": "https://github.com/mediavanity-dev/sealkeeper-app",
-    "description": null,
-    "private": false,
-    "language": "HTML",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 0,
-    "pushedAt": "2026-12-03T21:42:09Z",
-    "createdAt": "2026-12-03T02:18:44Z",
-    "sizeKB": 5546
-   },
-   "site": {
-    "url": "https://mediavanity-dev.github.io/sealkeeper-app/",
-    "domain": null,
-    "https": true,
-    "buildType": "legacy",
-    "buildStatus": "built",
-    "builtAt": "2026-12-03T21:42:52Z",
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 206
-    }
-   },
-   "workflows": [
-    {
-     "name": "pages-build-deployment",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/sealkeeper-app/actions/workflows/pages/pages-build-deployment",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "dynamic",
-      "at": "2026-12-03T21:42:11Z",
-      "url": "https://github.com/mediavanity-dev/sealkeeper-app/actions/runs/47209444971"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-11-23",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-24",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-25",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-26",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-27",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-28",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-29",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-30",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-01",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-02",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-03",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-04",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-05",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-06",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-11-23",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-24",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-25",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-26",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-27",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-28",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-29",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-30",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-01",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-02",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-03",
-      "count": 32,
-      "uniques": 23
-     },
-     {
-      "date": "2026-12-04",
-      "count": 13,
-      "uniques": 11
-     },
-     {
-      "date": "2026-12-05",
-      "count": 2,
-      "uniques": 2
-     },
-     {
-      "date": "2026-12-06",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "referrers": [],
-    "paths": [
-     {
-      "path": "/mediavanity-dev/sealkeeper-app",
-      "count": 1,
-      "uniques": 1
-     }
-    ]
-   }
-  },
-  {
-   "repo": {
     "name": "singing-key-app",
     "url": "https://github.com/mediavanity-dev/singing-key-app",
     "description": null,
@@ -694,7 +1076,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 144
+     "ms": 45
     }
    },
    "workflows": [
@@ -862,197 +1244,6 @@
   },
   {
    "repo": {
-    "name": "dashboard",
-    "url": "https://github.com/mediavanity-dev/dashboard",
-    "description": null,
-    "private": false,
-    "language": "HTML",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 0,
-    "pushedAt": "2026-12-02T15:13:24Z",
-    "createdAt": "2026-11-04T00:14:03Z",
-    "sizeKB": 173
-   },
-   "site": {
-    "url": "https://mediavanity-dev.github.io/dashboard/",
-    "domain": null,
-    "https": true,
-    "buildType": "workflow",
-    "buildStatus": null,
-    "builtAt": null,
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 160
-    }
-   },
-   "workflows": [
-    {
-     "name": "Update and deploy",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/dashboard/blob/main/.github/workflows/update.yml",
-     "run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "workflow_dispatch",
-      "at": "2026-12-07T17:51:25Z",
-      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/47883747548"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-11-23",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-24",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-25",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-26",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-27",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-28",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-29",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-30",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-01",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-02",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-03",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-04",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-05",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-06",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-11-23",
-      "count": 49,
-      "uniques": 26
-     },
-     {
-      "date": "2026-11-24",
-      "count": 18,
-      "uniques": 9
-     },
-     {
-      "date": "2026-11-25",
-      "count": 32,
-      "uniques": 16
-     },
-     {
-      "date": "2026-11-26",
-      "count": 10,
-      "uniques": 4
-     },
-     {
-      "date": "2026-11-27",
-      "count": 47,
-      "uniques": 20
-     },
-     {
-      "date": "2026-11-28",
-      "count": 75,
-      "uniques": 30
-     },
-     {
-      "date": "2026-11-29",
-      "count": 4,
-      "uniques": 1
-     },
-     {
-      "date": "2026-11-30",
-      "count": 21,
-      "uniques": 11
-     },
-     {
-      "date": "2026-12-01",
-      "count": 16,
-      "uniques": 10
-     },
-     {
-      "date": "2026-12-02",
-      "count": 27,
-      "uniques": 17
-     },
-     {
-      "date": "2026-12-03",
-      "count": 3,
-      "uniques": 3
-     },
-     {
-      "date": "2026-12-04",
-      "count": 8,
-      "uniques": 8
-     },
-     {
-      "date": "2026-12-05",
-      "count": 3,
-      "uniques": 2
-     },
-     {
-      "date": "2026-12-06",
-      "count": 3,
-      "uniques": 1
-     }
-    ],
-    "referrers": [],
-    "paths": []
-   }
-  },
-  {
-   "repo": {
     "name": "OpenWorld",
     "url": "https://github.com/mediavanity-dev/OpenWorld",
     "description": null,
@@ -1076,7 +1267,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 119
+     "ms": 55
     }
    },
    "workflows": [
@@ -1327,7 +1518,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 93
+     "ms": 157
     }
    },
    "workflows": [
@@ -1518,7 +1709,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 174
+     "ms": 92
     }
    },
    "workflows": [
@@ -1709,7 +1900,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 104
+     "ms": 62
     }
    },
    "workflows": [
@@ -1900,7 +2091,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 95
+     "ms": 48
     }
    },
    "workflows": [
@@ -2091,7 +2282,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 222
+     "ms": 132
     }
    },
    "workflows": [
@@ -2306,7 +2497,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 90
+     "ms": 85
     }
    },
    "workflows": [
@@ -2497,7 +2688,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 134
+     "ms": 58
     }
    },
    "workflows": [
@@ -2688,7 +2879,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 95
+     "ms": 50
     }
    },
    "workflows": [
@@ -2885,7 +3076,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 82
+     "ms": 49
     }
    },
    "workflows": [
@@ -3076,7 +3267,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 74
+     "ms": 78
     }
    },
    "workflows": [
@@ -3267,7 +3458,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 92
+     "ms": 256
     }
    },
    "workflows": [
@@ -3458,7 +3649,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 99
+     "ms": 102
     }
    },
    "workflows": [
@@ -3649,7 +3840,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 89
+     "ms": 53
     }
    },
    "workflows": [
@@ -3840,7 +4031,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 164
+     "ms": 79
     }
    },
    "workflows": [
@@ -4031,7 +4222,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 226
+     "ms": 59
     }
    },
    "workflows": [
@@ -4222,7 +4413,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 193
+     "ms": 50
     }
    },
    "workflows": [
@@ -4413,7 +4604,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 217
+     "ms": 130
     }
    },
    "workflows": [
@@ -4678,6 +4869,11 @@
      "sessions": 2,
      "views": 2
     },
+    "2026-12-07": {
+     "users": 1,
+     "sessions": 1,
+     "views": 1
+    },
     "2026-11-13": {
      "users": 0,
      "sessions": 2,
@@ -4692,13 +4888,13 @@
    "pages": [
     {
      "name": "/",
-     "count": 160
+     "count": 161
     }
    ],
    "sources": [
     {
      "name": "(direct)",
-     "count": 98
+     "count": 99
     },
     {
      "name": "google",
@@ -4708,7 +4904,7 @@
    "countries": [
     {
      "name": "United States",
-     "count": 48
+     "count": 49
     },
     {
      "name": "Germany",
@@ -4770,7 +4966,7 @@
    "devices": [
     {
      "name": "desktop",
-     "count": 61
+     "count": 62
     },
     {
      "name": "mobile",
@@ -5062,6 +5258,11 @@
   },
   "dailygeographer": {
    "daily": {
+    "2026-12-07": {
+     "users": 7,
+     "sessions": 7,
+     "views": 7
+    },
     "2026-11-07": {
      "users": 6,
      "sessions": 6,
@@ -5216,17 +5417,17 @@
    "pages": [
     {
      "name": "/",
-     "count": 94
+     "count": 101
     }
    ],
    "sources": [
     {
      "name": "(direct)",
-     "count": 80
+     "count": 86
     },
     {
      "name": "github.com",
-     "count": 2
+     "count": 3
     },
     {
      "name": "aimanhunt.online",
@@ -5251,6 +5452,10 @@
      "count": 41
     },
     {
+     "name": "China",
+     "count": 7
+    },
+    {
      "name": "Taiwan",
      "count": 3
     },
@@ -5268,10 +5473,6 @@
     },
     {
      "name": "Austria",
-     "count": 1
-    },
-    {
-     "name": "China",
      "count": 1
     },
     {
@@ -5298,7 +5499,7 @@
     },
     {
      "name": "mobile",
-     "count": 16
+     "count": 22
     }
    ]
   },
