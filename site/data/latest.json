@@ -1,11 +1,429 @@
 {
- "generatedAt": "2026-12-13T04:45:25.637Z",
+ "generatedAt": "2026-12-13T22:00:19.349Z",
  "owner": {
   "login": "mediavanity-dev",
   "url": "https://github.com/mediavanity-dev",
   "avatar": "https://avatars.githubusercontent.com/u/350796533?v=4"
  },
  "repos": [
+  {
+   "repo": {
+    "name": "dailygeographer",
+    "url": "https://github.com/mediavanity-dev/dailygeographer",
+    "description": "A new country every day",
+    "private": false,
+    "language": "JavaScript",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 1,
+    "pushedAt": "2026-12-13T13:21:31Z",
+    "createdAt": "2026-10-31T17:03:54Z",
+    "sizeKB": 3666
+   },
+   "site": {
+    "url": "https://dailygeographer.com/",
+    "domain": "dailygeographer.com",
+    "https": true,
+    "buildType": "workflow",
+    "buildStatus": null,
+    "builtAt": null,
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 103
+    }
+   },
+   "workflows": [
+    {
+     "name": "Weekly list check",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/dailygeographer/blob/main/.github/workflows/check-list.yml",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "at": "2026-12-07T07:34:56Z",
+      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/47772970841"
+     }
+    },
+    {
+     "name": "iOS → TestFlight",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/dailygeographer/blob/main/.github/workflows/ios-testflight.yml",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "at": "2026-12-02T22:31:13Z",
+      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/46985788462"
+     }
+    },
+    {
+     "name": "App Store listing",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/dailygeographer/blob/main/.github/workflows/store-listing.yml",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "workflow_dispatch",
+      "at": "2026-12-02T22:31:15Z",
+      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/46985794708"
+     }
+    },
+    {
+     "name": "Update and deploy",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/dailygeographer/blob/main/.github/workflows/update.yml",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "at": "2026-12-13T13:18:43Z",
+      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/49114495635"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-11-28",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-30",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-01",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-02",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-03",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-04",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-05",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-06",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-07",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-08",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-09",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-10",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-11-28",
+      "count": 16,
+      "uniques": 8
+     },
+     {
+      "date": "2026-11-29",
+      "count": 34,
+      "uniques": 15
+     },
+     {
+      "date": "2026-11-30",
+      "count": 28,
+      "uniques": 13
+     },
+     {
+      "date": "2026-12-01",
+      "count": 35,
+      "uniques": 20
+     },
+     {
+      "date": "2026-12-02",
+      "count": 46,
+      "uniques": 22
+     },
+     {
+      "date": "2026-12-03",
+      "count": 18,
+      "uniques": 11
+     },
+     {
+      "date": "2026-12-04",
+      "count": 56,
+      "uniques": 28
+     },
+     {
+      "date": "2026-12-05",
+      "count": 19,
+      "uniques": 11
+     },
+     {
+      "date": "2026-12-06",
+      "count": 30,
+      "uniques": 15
+     },
+     {
+      "date": "2026-12-07",
+      "count": 15,
+      "uniques": 7
+     },
+     {
+      "date": "2026-12-08",
+      "count": 27,
+      "uniques": 13
+     },
+     {
+      "date": "2026-12-09",
+      "count": 7,
+      "uniques": 2
+     },
+     {
+      "date": "2026-12-10",
+      "count": 40,
+      "uniques": 20
+     },
+     {
+      "date": "2026-12-11",
+      "count": 34,
+      "uniques": 16
+     }
+    ],
+    "referrers": [],
+    "paths": []
+   }
+  },
+  {
+   "repo": {
+    "name": "dashboard",
+    "url": "https://github.com/mediavanity-dev/dashboard",
+    "description": null,
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-12-13T04:45:27Z",
+    "createdAt": "2026-11-04T00:14:03Z",
+    "sizeKB": 203
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/dashboard/",
+    "domain": null,
+    "https": true,
+    "buildType": "workflow",
+    "buildStatus": null,
+    "builtAt": null,
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 224
+    }
+   },
+   "workflows": [
+    {
+     "name": "Update and deploy",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/dashboard/blob/main/.github/workflows/update.yml",
+     "run": {
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "schedule",
+      "at": "2026-12-13T21:59:48Z",
+      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/49169514173"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-11-28",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-29",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-11-30",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-01",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-02",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-03",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-04",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-05",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-06",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-07",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-08",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-09",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-10",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-11-28",
+      "count": 75,
+      "uniques": 30
+     },
+     {
+      "date": "2026-11-29",
+      "count": 4,
+      "uniques": 1
+     },
+     {
+      "date": "2026-11-30",
+      "count": 21,
+      "uniques": 11
+     },
+     {
+      "date": "2026-12-01",
+      "count": 16,
+      "uniques": 10
+     },
+     {
+      "date": "2026-12-02",
+      "count": 27,
+      "uniques": 17
+     },
+     {
+      "date": "2026-12-03",
+      "count": 3,
+      "uniques": 3
+     },
+     {
+      "date": "2026-12-04",
+      "count": 8,
+      "uniques": 8
+     },
+     {
+      "date": "2026-12-05",
+      "count": 3,
+      "uniques": 2
+     },
+     {
+      "date": "2026-12-06",
+      "count": 3,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-07",
+      "count": 2,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-08",
+      "count": 3,
+      "uniques": 2
+     },
+     {
+      "date": "2026-12-09",
+      "count": 9,
+      "uniques": 3
+     },
+     {
+      "date": "2026-12-10",
+      "count": 19,
+      "uniques": 11
+     },
+     {
+      "date": "2026-12-11",
+      "count": 32,
+      "uniques": 15
+     }
+    ],
+    "referrers": [],
+    "paths": []
+   }
+  },
   {
    "repo": {
     "name": "openearth-app",
@@ -31,7 +449,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 79
+     "ms": 41
     }
    },
    "workflows": [
@@ -222,7 +640,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 89
+     "ms": 49
     }
    },
    "workflows": [
@@ -413,7 +831,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 153
+     "ms": 35
     }
    },
    "workflows": [
@@ -604,7 +1022,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 90
+     "ms": 101
     }
    },
    "workflows": [
@@ -795,7 +1213,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 88
+     "ms": 79
     }
    },
    "workflows": [
@@ -986,7 +1404,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 147
+     "ms": 99
     }
    },
    "workflows": [
@@ -1154,233 +1572,6 @@
   },
   {
    "repo": {
-    "name": "dailygeographer",
-    "url": "https://github.com/mediavanity-dev/dailygeographer",
-    "description": "A new country every day",
-    "private": false,
-    "language": "JavaScript",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 1,
-    "pushedAt": "2026-12-12T22:10:13Z",
-    "createdAt": "2026-10-31T17:03:54Z",
-    "sizeKB": 3654
-   },
-   "site": {
-    "url": "https://dailygeographer.com/",
-    "domain": "dailygeographer.com",
-    "https": true,
-    "buildType": "workflow",
-    "buildStatus": null,
-    "builtAt": null,
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 182
-    }
-   },
-   "workflows": [
-    {
-     "name": "Weekly list check",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/dailygeographer/blob/main/.github/workflows/check-list.yml",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "at": "2026-12-07T07:34:56Z",
-      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/47772970841"
-     }
-    },
-    {
-     "name": "iOS → TestFlight",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/dailygeographer/blob/main/.github/workflows/ios-testflight.yml",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "at": "2026-12-02T22:31:13Z",
-      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/46985788462"
-     }
-    },
-    {
-     "name": "App Store listing",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/dailygeographer/blob/main/.github/workflows/store-listing.yml",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "workflow_dispatch",
-      "at": "2026-12-02T22:31:15Z",
-      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/46985794708"
-     }
-    },
-    {
-     "name": "Update and deploy",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/dailygeographer/blob/main/.github/workflows/update.yml",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "at": "2026-12-12T22:00:18Z",
-      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/49031659644"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-11-28",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-29",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-30",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-01",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-02",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-03",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-04",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-05",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-06",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-07",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-08",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-11-28",
-      "count": 16,
-      "uniques": 8
-     },
-     {
-      "date": "2026-11-29",
-      "count": 34,
-      "uniques": 15
-     },
-     {
-      "date": "2026-11-30",
-      "count": 28,
-      "uniques": 13
-     },
-     {
-      "date": "2026-12-01",
-      "count": 35,
-      "uniques": 20
-     },
-     {
-      "date": "2026-12-02",
-      "count": 46,
-      "uniques": 22
-     },
-     {
-      "date": "2026-12-03",
-      "count": 18,
-      "uniques": 11
-     },
-     {
-      "date": "2026-12-04",
-      "count": 56,
-      "uniques": 28
-     },
-     {
-      "date": "2026-12-05",
-      "count": 19,
-      "uniques": 11
-     },
-     {
-      "date": "2026-12-06",
-      "count": 30,
-      "uniques": 15
-     },
-     {
-      "date": "2026-12-07",
-      "count": 15,
-      "uniques": 7
-     },
-     {
-      "date": "2026-12-08",
-      "count": 27,
-      "uniques": 13
-     },
-     {
-      "date": "2026-12-09",
-      "count": 7,
-      "uniques": 2
-     },
-     {
-      "date": "2026-12-10",
-      "count": 40,
-      "uniques": 20
-     },
-     {
-      "date": "2026-12-11",
-      "count": 34,
-      "uniques": 16
-     }
-    ],
-    "referrers": [],
-    "paths": []
-   }
-  },
-  {
-   "repo": {
     "name": "pet-resting-respiratory-rate-support",
     "url": "https://github.com/mediavanity-dev/pet-resting-respiratory-rate-support",
     "description": "Support and privacy pages for the Pet Resting Respiratory Rate iPhone app",
@@ -1404,7 +1595,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 121
+     "ms": 59
     }
    },
    "workflows": [
@@ -1572,197 +1763,6 @@
   },
   {
    "repo": {
-    "name": "dashboard",
-    "url": "https://github.com/mediavanity-dev/dashboard",
-    "description": null,
-    "private": false,
-    "language": "HTML",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 0,
-    "pushedAt": "2026-12-12T09:49:10Z",
-    "createdAt": "2026-11-04T00:14:03Z",
-    "sizeKB": 201
-   },
-   "site": {
-    "url": "https://mediavanity-dev.github.io/dashboard/",
-    "domain": null,
-    "https": true,
-    "buildType": "workflow",
-    "buildStatus": null,
-    "builtAt": null,
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 76
-    }
-   },
-   "workflows": [
-    {
-     "name": "Update and deploy",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/dashboard/blob/main/.github/workflows/update.yml",
-     "run": {
-      "status": "in_progress",
-      "conclusion": null,
-      "event": "schedule",
-      "at": "2026-12-13T04:44:55Z",
-      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/49068147002"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-11-28",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-29",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-11-30",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-01",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-02",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-03",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-04",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-05",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-06",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-07",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-08",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-11-28",
-      "count": 75,
-      "uniques": 30
-     },
-     {
-      "date": "2026-11-29",
-      "count": 4,
-      "uniques": 1
-     },
-     {
-      "date": "2026-11-30",
-      "count": 21,
-      "uniques": 11
-     },
-     {
-      "date": "2026-12-01",
-      "count": 16,
-      "uniques": 10
-     },
-     {
-      "date": "2026-12-02",
-      "count": 27,
-      "uniques": 17
-     },
-     {
-      "date": "2026-12-03",
-      "count": 3,
-      "uniques": 3
-     },
-     {
-      "date": "2026-12-04",
-      "count": 8,
-      "uniques": 8
-     },
-     {
-      "date": "2026-12-05",
-      "count": 3,
-      "uniques": 2
-     },
-     {
-      "date": "2026-12-06",
-      "count": 3,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-07",
-      "count": 2,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-08",
-      "count": 3,
-      "uniques": 2
-     },
-     {
-      "date": "2026-12-09",
-      "count": 9,
-      "uniques": 3
-     },
-     {
-      "date": "2026-12-10",
-      "count": 19,
-      "uniques": 11
-     },
-     {
-      "date": "2026-12-11",
-      "count": 32,
-      "uniques": 15
-     }
-    ],
-    "referrers": [],
-    "paths": []
-   }
-  },
-  {
-   "repo": {
     "name": "grandparents-pregnancy-tracker-support",
     "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support",
     "description": "Support and privacy pages for the Grandparents Pregnancy Tracker iPhone app",
@@ -1786,7 +1786,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 91
+     "ms": 53
     }
    },
    "workflows": [
@@ -1977,7 +1977,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 96
+     "ms": 45
     }
    },
    "workflows": [
@@ -2168,7 +2168,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 82
+     "ms": 49
     }
    },
    "workflows": [
@@ -2359,7 +2359,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 85
+     "ms": 149
     }
    },
    "workflows": [
@@ -2556,7 +2556,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 290
+     "ms": 42
     }
    },
    "workflows": [
@@ -2747,7 +2747,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 86
+     "ms": 46
     }
    },
    "workflows": [
@@ -2938,7 +2938,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 102
+     "ms": 58
     }
    },
    "workflows": [
@@ -3129,7 +3129,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 222
+     "ms": 110
     }
    },
    "workflows": [
@@ -3344,7 +3344,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 100
+     "ms": 4057
     }
    },
    "workflows": [
@@ -3541,7 +3541,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 77
+     "ms": 66
     }
    },
    "workflows": [
@@ -3732,7 +3732,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 100
+     "ms": 47
     }
    },
    "workflows": [
@@ -3959,7 +3959,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 97
+     "ms": 63
     }
    },
    "workflows": [
@@ -4210,7 +4210,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 97
+     "ms": 51
     }
    },
    "workflows": [
@@ -4401,7 +4401,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 116
+     "ms": 41
     }
    },
    "workflows": [
@@ -4592,7 +4592,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 92
+     "ms": 63
     }
    },
    "workflows": [
@@ -4783,7 +4783,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 269
+     "ms": 127
     }
    },
    "workflows": [
