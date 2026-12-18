@@ -499,6 +499,12 @@
    "viewUniques": 0,
    "clones": 42,
    "cloneUniques": 20
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 57,
+   "cloneUniques": 21
   }
  },
  "standards": {
@@ -1003,6 +1009,12 @@
    "cloneUniques": 9
   },
   "2026-12-16": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
+  },
+  "2026-12-17": {
    "views": 0,
    "viewUniques": 0,
    "clones": 1,
@@ -1688,6 +1700,12 @@
    "views": 0,
    "viewUniques": 0,
    "clones": 2,
+   "cloneUniques": 1
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
    "cloneUniques": 1
   }
  },
@@ -2549,6 +2567,12 @@
    "viewUniques": 0,
    "clones": 18,
    "cloneUniques": 11
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
+   "cloneUniques": 2
   }
  },
  "wholeguitar": {
@@ -2887,6 +2911,12 @@
    "viewUniques": 0,
    "clones": 22,
    "cloneUniques": 15
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "alchemy-app": {
@@ -3171,6 +3201,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "ask-the-potato": {
@@ -3449,6 +3485,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
+   "cloneUniques": 2
   }
  },
  "standards-support": {
@@ -3718,7 +3760,9 @@
   },
   "2026-12-17": {
    "clones": 1,
-   "cloneUniques": 1
+   "cloneUniques": 1,
+   "views": 0,
+   "viewUniques": 0
   }
  },
  "pet-resting-respiratory-rate-support": {
@@ -3979,6 +4023,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "grandparents-pregnancy-tracker-support": {
@@ -4233,6 +4283,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "EarthRacer": {
@@ -4481,6 +4537,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
+   "cloneUniques": 2
   }
  },
  "openearth-app": {
@@ -4959,6 +5021,12 @@
    "viewUniques": 0,
    "clones": 15,
    "cloneUniques": 10
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 3,
+   "cloneUniques": 3
   }
  },
  "oil-change-log-support": {
@@ -5177,6 +5245,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "supervised-driving-log-support": {
@@ -5389,6 +5463,12 @@
    "viewUniques": 0,
    "clones": 2,
    "cloneUniques": 2
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "spa-log-support": {
@@ -5601,6 +5681,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
+   "cloneUniques": 2
   }
  },
  "dementia-day-clock-support": {
@@ -5813,6 +5899,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "quiet-voice-support": {
@@ -6025,6 +6117,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "chord-changes-support": {
@@ -6213,6 +6311,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "singing-key-app": {
@@ -6389,6 +6493,12 @@
    "viewUniques": 0,
    "clones": 29,
    "cloneUniques": 17
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 3,
+   "cloneUniques": 2
   }
  },
  "sealkeeper-app": {
@@ -6535,6 +6645,12 @@
    "viewUniques": 0,
    "clones": 4,
    "cloneUniques": 3
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "progression-analyzer-app": {
@@ -6669,6 +6785,12 @@
    "viewUniques": 0,
    "clones": 6,
    "cloneUniques": 3
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 29,
+   "cloneUniques": 17
   }
  },
  "mediavanity-dev.github.io": {
@@ -6785,6 +6907,12 @@
    "viewUniques": 0,
    "clones": 4,
    "cloneUniques": 3
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "song-league-app": {
@@ -6877,6 +7005,12 @@
    "viewUniques": 0,
    "clones": 21,
    "cloneUniques": 15
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 12,
+   "cloneUniques": 8
   }
  },
  "playlist-hub-app-site": {
@@ -6969,6 +7103,12 @@
    "viewUniques": 0,
    "clones": 31,
    "cloneUniques": 19
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 18,
+   "cloneUniques": 13
   }
  },
  "playlist-hub": {
@@ -7070,6 +7210,92 @@
   }
  },
  "guitar-progressions-app": {
+  "2026-12-05": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-06": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-07": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-08": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-09": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-10": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-11": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-12": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-13": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-14": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-15": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-16": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-17": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-18": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  }
+ },
+ "scale-reference-app": {
   "2026-12-05": {
    "views": 0,
    "viewUniques": 0,
