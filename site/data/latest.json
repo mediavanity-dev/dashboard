@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:42:54.945Z",
+ "generatedAt": "2026-12-20T21:49:20.748Z",
  "owner": {
   "login": "mediavanity-dev",
   "url": "https://github.com/mediavanity-dev",
@@ -17,9 +17,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 1,
-    "pushedAt": "2026-12-20T12:09:49Z",
+    "pushedAt": "2026-12-20T21:36:53Z",
     "createdAt": "2026-10-31T17:03:54Z",
-    "sizeKB": 3735
+    "sizeKB": 3751
    },
    "site": {
     "url": "https://dailygeographer.com/",
@@ -31,7 +31,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 348
+     "ms": 99
     }
    },
    "workflows": [
@@ -79,8 +79,8 @@
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "at": "2026-12-20T12:03:02Z",
-      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/50622551136"
+      "at": "2026-12-20T21:30:18Z",
+      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/50682503100"
      }
     }
    ],
@@ -244,9 +244,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 0,
-    "pushedAt": "2026-12-20T05:25:24Z",
+    "pushedAt": "2026-12-20T12:42:56Z",
     "createdAt": "2026-11-04T00:14:03Z",
-    "sizeKB": 274
+    "sizeKB": 276
    },
    "site": {
     "url": "https://mediavanity-dev.github.io/dashboard/",
@@ -258,7 +258,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 120
+     "ms": 47
     }
    },
    "workflows": [
@@ -270,8 +270,8 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
-      "at": "2026-12-20T12:42:10Z",
-      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/50626577729"
+      "at": "2026-12-20T21:48:49Z",
+      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/50684457748"
      }
     }
    ],
@@ -449,7 +449,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 169
+     "ms": 58
     }
    },
    "workflows": [
@@ -646,7 +646,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 106
+     "ms": 44
     }
    },
    "workflows": [
@@ -837,7 +837,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 112
+     "ms": 74
     }
    },
    "workflows": [
@@ -1028,7 +1028,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 89
+     "ms": 42
     }
    },
    "workflows": [
@@ -1225,7 +1225,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 94
+     "ms": 54
     }
    },
    "workflows": [
@@ -1416,7 +1416,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 105
+     "ms": 53
     }
    },
    "workflows": [
@@ -1607,7 +1607,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 118
+     "ms": 54
     }
    },
    "workflows": [
@@ -1810,7 +1810,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 119
+     "ms": 456
     }
    },
    "workflows": [
@@ -2061,7 +2061,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 123
+     "ms": 39
     }
    },
    "workflows": [
@@ -2252,7 +2252,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 93
+     "ms": 58
     }
    },
    "workflows": [
@@ -2443,7 +2443,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 102
+     "ms": 58
     }
    },
    "workflows": [
@@ -2634,7 +2634,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 104
+     "ms": 53
     }
    },
    "workflows": [
@@ -2825,7 +2825,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 145
+     "ms": 64
     }
    },
    "workflows": [
@@ -3016,7 +3016,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 286
+     "ms": 99
     }
    },
    "workflows": [
@@ -3207,7 +3207,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 103
+     "ms": 100
     }
    },
    "workflows": [
@@ -3398,7 +3398,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 404
+     "ms": 70
     }
    },
    "workflows": [
@@ -3589,7 +3589,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 1388
+     "ms": 140
     }
    },
    "workflows": [
@@ -3804,7 +3804,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 105
+     "ms": 225
     }
    },
    "workflows": [
@@ -4031,7 +4031,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 114
+     "ms": 56
     }
    },
    "workflows": [
@@ -4222,7 +4222,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 101
+     "ms": 75
     }
    },
    "workflows": [
@@ -4413,7 +4413,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 88
+     "ms": 67
     }
    },
    "workflows": [
@@ -4631,7 +4631,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 133
+     "ms": 58
     }
    },
    "workflows": [
@@ -4822,7 +4822,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 210
+     "ms": 58
     }
    },
    "workflows": [
@@ -5013,7 +5013,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 103
+     "ms": 50
     }
    },
    "workflows": [
@@ -5204,7 +5204,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 175
+     "ms": 42
     }
    },
    "workflows": [
@@ -5395,7 +5395,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 107
+     "ms": 44
     }
    },
    "workflows": [
@@ -5586,7 +5586,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 105
+     "ms": 68
     }
    },
    "workflows": [
@@ -5777,7 +5777,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 108
+     "ms": 46
     }
    },
    "workflows": [
