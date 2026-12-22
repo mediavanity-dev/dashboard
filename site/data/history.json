@@ -523,6 +523,12 @@
    "viewUniques": 0,
    "clones": 27,
    "cloneUniques": 9
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 49,
+   "cloneUniques": 20
   }
  },
  "standards": {
@@ -1055,6 +1061,12 @@
    "viewUniques": 0,
    "clones": 2,
    "cloneUniques": 2
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "dashboard": {
@@ -1417,6 +1429,12 @@
    "viewUniques": 0,
    "clones": 30,
    "cloneUniques": 14
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 36,
+   "cloneUniques": 17
   }
  },
  "chordshapes": {
@@ -1779,6 +1797,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "fretboard": {
@@ -2319,6 +2343,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "OpenWorld": {
@@ -2680,6 +2710,12 @@
    "views": 0,
    "viewUniques": 0,
    "clones": 8,
+   "cloneUniques": 2
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
    "cloneUniques": 2
   }
  },
@@ -3043,6 +3079,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "alchemy-app": {
@@ -3351,6 +3393,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 4,
+   "cloneUniques": 3
   }
  },
  "ask-the-potato": {
@@ -3653,6 +3701,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "standards-support": {
@@ -3943,6 +3997,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 3,
+   "cloneUniques": 2
   }
  },
  "pet-resting-respiratory-rate-support": {
@@ -4227,6 +4287,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "grandparents-pregnancy-tracker-support": {
@@ -4505,6 +4571,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "EarthRacer": {
@@ -4777,6 +4849,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 1,
+   "viewUniques": 1,
+   "clones": 2,
+   "cloneUniques": 2
   }
  },
  "openearth-app": {
@@ -5049,6 +5127,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 4,
+   "cloneUniques": 3
   }
  },
  "earthracer-app": {
@@ -5297,6 +5381,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 3,
+   "cloneUniques": 2
   }
  },
  "oil-change-log-support": {
@@ -5539,6 +5629,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "supervised-driving-log-support": {
@@ -5771,6 +5867,12 @@
    "cloneUniques": 0
   },
   "2026-12-20": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-21": {
    "views": 0,
    "viewUniques": 0,
    "clones": 0,
@@ -6011,6 +6113,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "dementia-day-clock-support": {
@@ -6247,6 +6355,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "quiet-voice-support": {
@@ -6483,6 +6597,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "chord-changes-support": {
@@ -6695,6 +6815,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 5,
+   "cloneUniques": 4
   }
  },
  "singing-key-app": {
@@ -6895,6 +7021,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 6,
+   "cloneUniques": 5
   }
  },
  "sealkeeper-app": {
@@ -7065,6 +7197,12 @@
    "viewUniques": 0,
    "clones": 2,
    "cloneUniques": 1
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
+   "cloneUniques": 2
   }
  },
  "progression-analyzer-app": {
@@ -7223,6 +7361,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 5,
+   "cloneUniques": 4
   }
  },
  "mediavanity-dev.github.io": {
@@ -7363,6 +7507,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "song-league-app": {
@@ -7479,6 +7629,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "playlist-hub-app-site": {
@@ -7591,6 +7747,12 @@
    "cloneUniques": 1
   },
   "2026-12-20": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-21": {
    "views": 0,
    "viewUniques": 0,
    "clones": 0,
@@ -7711,6 +7873,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "guitar-progressions-app": {
@@ -7809,6 +7977,12 @@
    "viewUniques": 0,
    "clones": 3,
    "cloneUniques": 2
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 6,
+   "cloneUniques": 4
   }
  },
  "scale-reference-app": {
@@ -7907,6 +8081,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-21": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 5,
+   "cloneUniques": 3
   }
  },
  "statistics-for-everyone-site": {
@@ -7991,8 +8171,8 @@
   "2026-12-21": {
    "views": 0,
    "viewUniques": 0,
-   "clones": 0,
-   "cloneUniques": 0
+   "clones": 41,
+   "cloneUniques": 25
   },
   "2026-12-22": {
    "views": 0,
@@ -8083,8 +8263,8 @@
   "2026-12-21": {
    "views": 0,
    "viewUniques": 0,
-   "clones": 0,
-   "cloneUniques": 0
+   "clones": 30,
+   "cloneUniques": 21
   },
   "2026-12-22": {
    "views": 0,
