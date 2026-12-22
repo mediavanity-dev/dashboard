@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:53:51.772Z",
+ "generatedAt": "2026-12-22T00:53:11.607Z",
  "owner": {
   "login": "mediavanity-dev",
   "url": "https://github.com/mediavanity-dev",
@@ -17,9 +17,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 1,
-    "pushedAt": "2026-12-21T15:03:57Z",
+    "pushedAt": "2026-12-22T00:36:58Z",
     "createdAt": "2026-10-31T17:03:54Z",
-    "sizeKB": 3762
+    "sizeKB": 3766
    },
    "site": {
     "url": "https://dailygeographer.com/",
@@ -31,7 +31,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 80
+     "ms": 333
     }
    },
    "workflows": [
@@ -79,8 +79,8 @@
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "at": "2026-12-21T15:00:12Z",
-      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/50828509488"
+      "at": "2026-12-22T00:28:08Z",
+      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/50935252147"
      }
     }
    ],
@@ -235,6 +235,197 @@
   },
   {
    "repo": {
+    "name": "statistics-for-everyone-site",
+    "url": "https://github.com/mediavanity-dev/statistics-for-everyone-site",
+    "description": "statisticsforeveryone.com: statistics for visual thinkers",
+    "private": false,
+    "language": "JavaScript",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-12-21T17:36:29Z",
+    "createdAt": "2026-12-21T05:36:33Z",
+    "sizeKB": 224
+   },
+   "site": {
+    "url": "https://statisticsforeveryone.com/",
+    "domain": "statisticsforeveryone.com",
+    "https": true,
+    "buildType": "legacy",
+    "buildStatus": "built",
+    "builtAt": "2026-12-21T17:36:59Z",
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 173
+    }
+   },
+   "workflows": [
+    {
+     "name": "pages-build-deployment",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/statistics-for-everyone-site/actions/workflows/pages/pages-build-deployment",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "at": "2026-12-21T17:36:30Z",
+      "url": "https://github.com/mediavanity-dev/statistics-for-everyone-site/actions/runs/50859679281"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-12-09",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-10",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-12",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-13",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-12-09",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-10",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-12",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-13",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "referrers": [],
+    "paths": []
+   }
+  },
+  {
+   "repo": {
     "name": "dashboard",
     "url": "https://github.com/mediavanity-dev/dashboard",
     "description": null,
@@ -244,9 +435,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 0,
-    "pushedAt": "2026-12-21T05:58:18Z",
+    "pushedAt": "2026-12-21T15:53:54Z",
     "createdAt": "2026-11-04T00:14:03Z",
-    "sizeKB": 296
+    "sizeKB": 298
    },
    "site": {
     "url": "https://mediavanity-dev.github.io/dashboard/",
@@ -258,7 +449,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 62
+     "ms": 272
     }
    },
    "workflows": [
@@ -270,8 +461,8 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
-      "at": "2026-12-21T15:53:13Z",
-      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/50839203355"
+      "at": "2026-12-22T00:52:20Z",
+      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/50939203203"
      }
     }
    ],
@@ -426,197 +617,6 @@
   },
   {
    "repo": {
-    "name": "statistics-for-everyone-site",
-    "url": "https://github.com/mediavanity-dev/statistics-for-everyone-site",
-    "description": "statisticsforeveryone.com: statistics for visual thinkers",
-    "private": false,
-    "language": "JavaScript",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 0,
-    "pushedAt": "2026-12-21T05:58:13Z",
-    "createdAt": "2026-12-21T05:36:33Z",
-    "sizeKB": 132
-   },
-   "site": {
-    "url": "https://statisticsforeveryone.com/",
-    "domain": "statisticsforeveryone.com",
-    "https": true,
-    "buildType": "legacy",
-    "buildStatus": "built",
-    "builtAt": "2026-12-21T05:58:40Z",
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 61
-    }
-   },
-   "workflows": [
-    {
-     "name": "pages-build-deployment",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/statistics-for-everyone-site/actions/workflows/pages/pages-build-deployment",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "dynamic",
-      "at": "2026-12-21T05:58:14Z",
-      "url": "https://github.com/mediavanity-dev/statistics-for-everyone-site/actions/runs/50739221669"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-12-08",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-12",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-13",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-18",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-12-08",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-12",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-13",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-18",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "referrers": [],
-    "paths": []
-   }
-  },
-  {
-   "repo": {
     "name": "alchemy-app",
     "url": "https://github.com/mediavanity-dev/alchemy-app",
     "description": "Website for Alchemy: Melody to Chords, for iPhone",
@@ -640,7 +640,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 147
+     "ms": 305
     }
    },
    "workflows": [
@@ -831,7 +831,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 61
+     "ms": 256
     }
    },
    "workflows": [
@@ -1049,7 +1049,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 42
+     "ms": 248
     }
    },
    "workflows": [
@@ -1240,7 +1240,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 348
+     "ms": 251
     }
    },
    "workflows": [
@@ -1431,7 +1431,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 57
+     "ms": 251
     }
    },
    "workflows": [
@@ -1622,7 +1622,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 332
+     "ms": 108
     }
    },
    "workflows": [
@@ -1813,7 +1813,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 46
+     "ms": 108
     }
    },
    "workflows": [
@@ -2010,7 +2010,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 47
+     "ms": 103
     }
    },
    "workflows": [
@@ -2201,7 +2201,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 95
+     "ms": 108
     }
    },
    "workflows": [
@@ -2392,7 +2392,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 42
+     "ms": 275
     }
    },
    "workflows": [
@@ -2412,11 +2412,6 @@
    "traffic": {
     "views": [
      {
-      "date": "2026-12-08",
-      "count": 0,
-      "uniques": 0
-     },
-     {
       "date": "2026-12-09",
       "count": 0,
       "uniques": 0
@@ -2478,17 +2473,17 @@
      },
      {
       "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
       "count": 0,
       "uniques": 0
      }
     ],
     "clones": [
      {
-      "date": "2026-12-08",
-      "count": 0,
-      "uniques": 0
-     },
-     {
       "date": "2026-12-09",
       "count": 0,
       "uniques": 0
@@ -2550,6 +2545,11 @@
      },
      {
       "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
       "count": 0,
       "uniques": 0
      }
@@ -2583,7 +2583,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 40
+     "ms": 253
     }
    },
    "workflows": [
@@ -2780,7 +2780,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 40
+     "ms": 97
     }
    },
    "workflows": [
@@ -2971,7 +2971,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 51
+     "ms": 93
     }
    },
    "workflows": [
@@ -3162,7 +3162,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 61
+     "ms": 431
     }
    },
    "workflows": [
@@ -3365,7 +3365,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 142
+     "ms": 278
     }
    },
    "workflows": [
@@ -3616,7 +3616,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 47
+     "ms": 109
     }
    },
    "workflows": [
@@ -3807,7 +3807,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 106
+     "ms": 192
     }
    },
    "workflows": [
@@ -3998,7 +3998,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 62
+     "ms": 101
     }
    },
    "workflows": [
@@ -4189,7 +4189,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 60
+     "ms": 364
     }
    },
    "workflows": [
@@ -4380,7 +4380,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 132
+     "ms": 172
     }
    },
    "workflows": [
@@ -4595,7 +4595,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 164
+     "ms": 264
     }
    },
    "workflows": [
@@ -4822,7 +4822,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 36
+     "ms": 94
     }
    },
    "workflows": [
@@ -5013,7 +5013,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 64
+     "ms": 262
     }
    },
    "workflows": [
@@ -5204,7 +5204,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 35
+     "ms": 298
     }
    },
    "workflows": [
@@ -5395,7 +5395,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 51
+     "ms": 108
     }
    },
    "workflows": [
@@ -5586,7 +5586,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 46
+     "ms": 246
     }
    },
    "workflows": [
@@ -5777,7 +5777,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 57
+     "ms": 277
     }
    },
    "workflows": [
@@ -5968,7 +5968,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 49
+     "ms": 94
     }
    },
    "workflows": [
@@ -6159,7 +6159,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 46
+     "ms": 249
     }
    },
    "workflows": [
