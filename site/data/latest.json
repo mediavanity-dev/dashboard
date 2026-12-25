@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T06:37:52.528Z",
+ "generatedAt": "2026-12-25T18:53:32.305Z",
  "owner": {
   "login": "mediavanity-dev",
   "url": "https://github.com/mediavanity-dev",
@@ -17,9 +17,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 1,
-    "pushedAt": "2026-12-25T05:58:48Z",
+    "pushedAt": "2026-12-25T13:44:04Z",
     "createdAt": "2026-10-31T17:03:54Z",
-    "sizeKB": 4126
+    "sizeKB": 4134
    },
    "site": {
     "url": "https://dailygeographer.com/",
@@ -31,7 +31,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 231
+     "ms": 127
     }
    },
    "workflows": [
@@ -91,18 +91,13 @@
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "at": "2026-12-25T05:52:35Z",
-      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/51735076923"
+      "at": "2026-12-25T13:37:10Z",
+      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/51793481776"
      }
     }
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -167,14 +162,14 @@
       "date": "2026-12-23",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-10",
-      "count": 40,
-      "uniques": 20
-     },
      {
       "date": "2026-12-11",
       "count": 34,
@@ -239,6 +234,11 @@
       "date": "2026-12-23",
       "count": 22,
       "uniques": 11
+     },
+     {
+      "date": "2026-12-24",
+      "count": 46,
+      "uniques": 25
      }
     ],
     "referrers": [],
@@ -256,9 +256,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 0,
-    "pushedAt": "2026-12-24T23:08:22Z",
+    "pushedAt": "2026-12-25T06:37:54Z",
     "createdAt": "2026-11-04T00:14:03Z",
-    "sizeKB": 346
+    "sizeKB": 365
    },
    "site": {
     "url": "https://mediavanity-dev.github.io/dashboard/",
@@ -270,7 +270,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 121
+     "ms": 44
     }
    },
    "workflows": [
@@ -282,8 +282,8 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
-      "at": "2026-12-25T06:36:59Z",
-      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/51740817044"
+      "at": "2026-12-25T18:52:59Z",
+      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/51832243418"
      }
     }
    ],
@@ -461,7 +461,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 221
+     "ms": 84
     }
    },
    "workflows": [
@@ -480,16 +480,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -549,19 +539,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -621,6 +611,16 @@
       "date": "2026-12-22",
       "count": 18,
       "uniques": 10
+     },
+     {
+      "date": "2026-12-23",
+      "count": 36,
+      "uniques": 19
+     },
+     {
+      "date": "2026-12-24",
+      "count": 6,
+      "uniques": 4
      }
     ],
     "referrers": [],
@@ -652,7 +652,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 209
+     "ms": 89
     }
    },
    "workflows": [
@@ -707,16 +707,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -776,19 +766,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 2,
-      "uniques": 1
      },
      {
-      "date": "2026-12-10",
+      "date": "2026-12-23",
       "count": 0,
       "uniques": 0
      },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
      {
       "date": "2026-12-11",
       "count": 5,
@@ -848,6 +838,16 @@
       "date": "2026-12-22",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-23",
+      "count": 6,
+      "uniques": 5
+     },
+     {
+      "date": "2026-12-24",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -879,7 +879,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 141
+     "ms": 102
     }
    },
    "workflows": [
@@ -898,16 +898,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -967,19 +957,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 5,
@@ -1039,6 +1029,16 @@
       "date": "2026-12-22",
       "count": 2,
       "uniques": 2
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "referrers": [],
@@ -1070,7 +1070,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 125
+     "ms": 73
     }
    },
    "workflows": [
@@ -1089,16 +1089,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -1158,19 +1148,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-10",
-      "count": 1,
-      "uniques": 1
-     },
      {
       "date": "2026-12-11",
       "count": 3,
@@ -1230,6 +1220,16 @@
       "date": "2026-12-22",
       "count": 2,
       "uniques": 2
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "referrers": [
@@ -1288,7 +1288,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 113
+     "ms": 61
     }
    },
    "workflows": [
@@ -1307,16 +1307,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -1376,19 +1366,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
-     }
-    ],
-    "clones": [
+     },
      {
-      "date": "2026-12-09",
+      "date": "2026-12-23",
       "count": 0,
       "uniques": 0
      },
      {
-      "date": "2026-12-10",
-      "count": 1,
-      "uniques": 1
-     },
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
      {
       "date": "2026-12-11",
       "count": 3,
@@ -1448,6 +1438,16 @@
       "date": "2026-12-22",
       "count": 14,
       "uniques": 9
+     },
+     {
+      "date": "2026-12-23",
+      "count": 2,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-24",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -1479,7 +1479,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 112
+     "ms": 104
     }
    },
    "workflows": [
@@ -1498,16 +1498,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -1567,19 +1557,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -1639,6 +1629,16 @@
       "date": "2026-12-22",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -1670,7 +1670,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 104
+     "ms": 47
     }
    },
    "workflows": [
@@ -1861,7 +1861,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 107
+     "ms": 44
     }
    },
    "workflows": [
@@ -1880,16 +1880,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -1949,19 +1939,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 1,
-      "uniques": 1
      },
      {
-      "date": "2026-12-10",
+      "date": "2026-12-23",
       "count": 0,
       "uniques": 0
      },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
      {
       "date": "2026-12-11",
       "count": 2,
@@ -2021,6 +2011,16 @@
       "date": "2026-12-22",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-23",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "referrers": [],
@@ -2052,7 +2052,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 107
+     "ms": 40
     }
    },
    "workflows": [
@@ -2249,7 +2249,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 101
+     "ms": 103
     }
    },
    "workflows": [
@@ -2268,11 +2268,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -2337,14 +2332,14 @@
       "date": "2026-12-23",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-10",
-      "count": 1,
-      "uniques": 1
-     },
      {
       "date": "2026-12-11",
       "count": 20,
@@ -2409,6 +2404,11 @@
       "date": "2026-12-23",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "referrers": [],
@@ -2440,7 +2440,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 127
+     "ms": 48
     }
    },
    "workflows": [
@@ -2459,787 +2459,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-12",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-13",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-18",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-22",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 2,
-      "uniques": 2
-     },
-     {
-      "date": "2026-12-12",
-      "count": 13,
-      "uniques": 8
-     },
-     {
-      "date": "2026-12-13",
-      "count": 3,
-      "uniques": 3
-     },
-     {
-      "date": "2026-12-14",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-15",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-16",
-      "count": 16,
-      "uniques": 10
-     },
-     {
-      "date": "2026-12-17",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-18",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-19",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 3,
-      "uniques": 2
-     },
-     {
-      "date": "2026-12-22",
-      "count": 2,
-      "uniques": 2
-     }
-    ],
-    "referrers": [],
-    "paths": []
-   }
-  },
-  {
-   "repo": {
-    "name": "apps",
-    "url": "https://github.com/mediavanity-dev/apps",
-    "description": "Which of our apps suits you: pages for musicians and geography fans",
-    "private": false,
-    "language": "HTML",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 0,
-    "pushedAt": "2026-12-21T02:21:12Z",
-    "createdAt": "2026-12-21T02:21:08Z",
-    "sizeKB": 51
-   },
-   "site": {
-    "url": "https://mediavanity-dev.github.io/apps/",
-    "domain": null,
-    "https": true,
-    "buildType": "legacy",
-    "buildStatus": "built",
-    "builtAt": "2026-12-21T02:22:10Z",
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 124
-    }
-   },
-   "workflows": [
-    {
-     "name": "pages-build-deployment",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/apps/actions/workflows/pages/pages-build-deployment",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "dynamic",
-      "at": "2026-12-21T02:21:14Z",
-      "url": "https://github.com/mediavanity-dev/apps/actions/runs/50713676656"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-12",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-13",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-18",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-22",
-      "count": 1,
-      "uniques": 1
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-12",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-13",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-18",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 30,
-      "uniques": 21
-     },
-     {
-      "date": "2026-12-22",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "referrers": [],
-    "paths": [
-     {
-      "path": "/mediavanity-dev/apps",
-      "count": 1,
-      "uniques": 1
-     }
-    ]
-   }
-  },
-  {
-   "repo": {
-    "name": "mediavanity-dev.github.io",
-    "url": "https://github.com/mediavanity-dev/mediavanity-dev.github.io",
-    "description": "Hub page for mediavanity's apps",
-    "private": false,
-    "language": "HTML",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 0,
-    "pushedAt": "2026-12-16T17:51:00Z",
-    "createdAt": "2026-12-11T01:42:53Z",
-    "sizeKB": 7
-   },
-   "site": {
-    "url": "https://mediavanity-dev.github.io/",
-    "domain": null,
-    "https": true,
-    "buildType": "legacy",
-    "buildStatus": "built",
-    "builtAt": "2026-12-16T17:51:21Z",
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 90
-    }
-   },
-   "workflows": [
-    {
-     "name": "pages-build-deployment",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/mediavanity-dev.github.io/actions/workflows/pages/pages-build-deployment",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "dynamic",
-      "at": "2026-12-16T17:51:02Z",
-      "url": "https://github.com/mediavanity-dev/mediavanity-dev.github.io/actions/runs/49864291722"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-12",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-13",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-18",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-22",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 48,
-      "uniques": 28
-     },
-     {
-      "date": "2026-12-12",
-      "count": 18,
-      "uniques": 12
-     },
-     {
-      "date": "2026-12-13",
-      "count": 3,
-      "uniques": 3
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-16",
-      "count": 4,
-      "uniques": 3
-     },
-     {
-      "date": "2026-12-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-18",
-      "count": 3,
-      "uniques": 3
-     },
-     {
-      "date": "2026-12-19",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-22",
-      "count": 1,
-      "uniques": 1
-     }
-    ],
-    "referrers": [],
-    "paths": [
-     {
-      "path": "/mediavanity-dev/mediavanity-dev.github.io",
-      "count": 1,
-      "uniques": 1
-     }
-    ]
-   }
-  },
-  {
-   "repo": {
-    "name": "playlist-hub-app-site",
-    "url": "https://github.com/mediavanity-dev/playlist-hub-app-site",
-    "description": null,
-    "private": false,
-    "language": "HTML",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 0,
-    "pushedAt": "2026-12-16T17:49:36Z",
-    "createdAt": "2026-12-15T02:10:51Z",
-    "sizeKB": 33
-   },
-   "site": {
-    "url": "https://mediavanity-dev.github.io/playlist-hub-app-site/",
-    "domain": null,
-    "https": true,
-    "buildType": "legacy",
-    "buildStatus": "built",
-    "builtAt": "2026-12-16T17:50:12Z",
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 107
-    }
-   },
-   "workflows": [
-    {
-     "name": "pages-build-deployment",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/playlist-hub-app-site/actions/workflows/pages/pages-build-deployment",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "dynamic",
-      "at": "2026-12-16T17:49:37Z",
-      "url": "https://github.com/mediavanity-dev/playlist-hub-app-site/actions/runs/49863997745"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-12",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-13",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-18",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-22",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-12",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-13",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 26,
-      "uniques": 19
-     },
-     {
-      "date": "2026-12-16",
-      "count": 31,
-      "uniques": 19
-     },
-     {
-      "date": "2026-12-17",
-      "count": 18,
-      "uniques": 13
-     },
-     {
-      "date": "2026-12-18",
-      "count": 4,
-      "uniques": 3
-     },
-     {
-      "date": "2026-12-19",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-22",
-      "count": 2,
-      "uniques": 2
-     }
-    ],
-    "referrers": [],
-    "paths": []
-   }
-  },
-  {
-   "repo": {
-    "name": "song-league-app",
-    "url": "https://github.com/mediavanity-dev/song-league-app",
-    "description": "Song League support and privacy pages",
-    "private": false,
-    "language": "HTML",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 0,
-    "pushedAt": "2026-12-16T17:49:34Z",
-    "createdAt": "2026-12-15T04:46:38Z",
-    "sizeKB": 18
-   },
-   "site": {
-    "url": "https://mediavanity-dev.github.io/song-league-app/",
-    "domain": null,
-    "https": true,
-    "buildType": "legacy",
-    "buildStatus": "built",
-    "builtAt": "2026-12-16T17:50:07Z",
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 121
-    }
-   },
-   "workflows": [
-    {
-     "name": "pages-build-deployment",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/song-league-app/actions/workflows/pages/pages-build-deployment",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "dynamic",
-      "at": "2026-12-16T17:49:35Z",
-      "url": "https://github.com/mediavanity-dev/song-league-app/actions/runs/49863989620"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -3304,14 +2523,790 @@
       "date": "2026-12-23",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
      {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "count": 2,
+      "uniques": 2
+     },
+     {
+      "date": "2026-12-12",
+      "count": 13,
+      "uniques": 8
+     },
+     {
+      "date": "2026-12-13",
+      "count": 3,
+      "uniques": 3
+     },
+     {
+      "date": "2026-12-14",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-15",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-16",
+      "count": 16,
+      "uniques": 10
+     },
+     {
+      "date": "2026-12-17",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-18",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-19",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-20",
       "count": 0,
       "uniques": 0
      },
+     {
+      "date": "2026-12-21",
+      "count": 3,
+      "uniques": 2
+     },
+     {
+      "date": "2026-12-22",
+      "count": 2,
+      "uniques": 2
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 2,
+      "uniques": 2
+     }
+    ],
+    "referrers": [],
+    "paths": []
+   }
+  },
+  {
+   "repo": {
+    "name": "apps",
+    "url": "https://github.com/mediavanity-dev/apps",
+    "description": "Which of our apps suits you: pages for musicians and geography fans",
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-12-21T02:21:12Z",
+    "createdAt": "2026-12-21T02:21:08Z",
+    "sizeKB": 51
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/apps/",
+    "domain": null,
+    "https": true,
+    "buildType": "legacy",
+    "buildStatus": "built",
+    "builtAt": "2026-12-21T02:22:10Z",
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 43
+    }
+   },
+   "workflows": [
+    {
+     "name": "pages-build-deployment",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/apps/actions/workflows/pages/pages-build-deployment",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "at": "2026-12-21T02:21:14Z",
+      "url": "https://github.com/mediavanity-dev/apps/actions/runs/50713676656"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-12",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-13",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-12",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-13",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 30,
+      "uniques": 21
+     },
+     {
+      "date": "2026-12-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 1,
+      "uniques": 1
+     }
+    ],
+    "referrers": [],
+    "paths": [
+     {
+      "path": "/mediavanity-dev/apps",
+      "count": 1,
+      "uniques": 1
+     }
+    ]
+   }
+  },
+  {
+   "repo": {
+    "name": "mediavanity-dev.github.io",
+    "url": "https://github.com/mediavanity-dev/mediavanity-dev.github.io",
+    "description": "Hub page for mediavanity's apps",
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-12-16T17:51:00Z",
+    "createdAt": "2026-12-11T01:42:53Z",
+    "sizeKB": 7
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/",
+    "domain": null,
+    "https": true,
+    "buildType": "legacy",
+    "buildStatus": "built",
+    "builtAt": "2026-12-16T17:51:21Z",
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 36
+    }
+   },
+   "workflows": [
+    {
+     "name": "pages-build-deployment",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/mediavanity-dev.github.io/actions/workflows/pages/pages-build-deployment",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "at": "2026-12-16T17:51:02Z",
+      "url": "https://github.com/mediavanity-dev/mediavanity-dev.github.io/actions/runs/49864291722"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-12",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-13",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-12-11",
+      "count": 48,
+      "uniques": 28
+     },
+     {
+      "date": "2026-12-12",
+      "count": 18,
+      "uniques": 12
+     },
+     {
+      "date": "2026-12-13",
+      "count": 3,
+      "uniques": 3
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-16",
+      "count": 4,
+      "uniques": 3
+     },
+     {
+      "date": "2026-12-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-18",
+      "count": 3,
+      "uniques": 3
+     },
+     {
+      "date": "2026-12-19",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 1,
+      "uniques": 1
+     }
+    ],
+    "referrers": [],
+    "paths": [
+     {
+      "path": "/mediavanity-dev/mediavanity-dev.github.io",
+      "count": 1,
+      "uniques": 1
+     }
+    ]
+   }
+  },
+  {
+   "repo": {
+    "name": "playlist-hub-app-site",
+    "url": "https://github.com/mediavanity-dev/playlist-hub-app-site",
+    "description": null,
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-12-16T17:49:36Z",
+    "createdAt": "2026-12-15T02:10:51Z",
+    "sizeKB": 33
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/playlist-hub-app-site/",
+    "domain": null,
+    "https": true,
+    "buildType": "legacy",
+    "buildStatus": "built",
+    "builtAt": "2026-12-16T17:50:12Z",
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 58
+    }
+   },
+   "workflows": [
+    {
+     "name": "pages-build-deployment",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/playlist-hub-app-site/actions/workflows/pages/pages-build-deployment",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "at": "2026-12-16T17:49:37Z",
+      "url": "https://github.com/mediavanity-dev/playlist-hub-app-site/actions/runs/49863997745"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-12",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-13",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-12",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-13",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 26,
+      "uniques": 19
+     },
+     {
+      "date": "2026-12-16",
+      "count": 31,
+      "uniques": 19
+     },
+     {
+      "date": "2026-12-17",
+      "count": 18,
+      "uniques": 13
+     },
+     {
+      "date": "2026-12-18",
+      "count": 4,
+      "uniques": 3
+     },
+     {
+      "date": "2026-12-19",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
+      "count": 2,
+      "uniques": 2
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 1,
+      "uniques": 1
+     }
+    ],
+    "referrers": [],
+    "paths": []
+   }
+  },
+  {
+   "repo": {
+    "name": "song-league-app",
+    "url": "https://github.com/mediavanity-dev/song-league-app",
+    "description": "Song League support and privacy pages",
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-12-16T17:49:34Z",
+    "createdAt": "2026-12-15T04:46:38Z",
+    "sizeKB": 18
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/song-league-app/",
+    "domain": null,
+    "https": true,
+    "buildType": "legacy",
+    "buildStatus": "built",
+    "builtAt": "2026-12-16T17:50:07Z",
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 50
+    }
+   },
+   "workflows": [
+    {
+     "name": "pages-build-deployment",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/song-league-app/actions/workflows/pages/pages-build-deployment",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "at": "2026-12-16T17:49:35Z",
+      "url": "https://github.com/mediavanity-dev/song-league-app/actions/runs/49863989620"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-12",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-13",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
      {
       "date": "2026-12-11",
       "count": 0,
@@ -3376,6 +3371,11 @@
       "date": "2026-12-23",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -3407,7 +3407,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 118
+     "ms": 72
     }
    },
    "workflows": [
@@ -3426,16 +3426,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -3495,19 +3485,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -3567,6 +3557,16 @@
       "date": "2026-12-22",
       "count": 3,
       "uniques": 3
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [
@@ -3610,7 +3610,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 116
+     "ms": 53
     }
    },
    "workflows": [
@@ -3690,16 +3690,6 @@
    "traffic": {
     "views": [
      {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
       "date": "2026-12-11",
       "count": 0,
       "uniques": 0
@@ -3758,19 +3748,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 4,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-10",
-      "count": 1,
-      "uniques": 1
-     },
      {
       "date": "2026-12-11",
       "count": 41,
@@ -3830,6 +3820,16 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-24",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -3861,7 +3861,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 221
+     "ms": 50
     }
    },
    "workflows": [
@@ -3880,16 +3880,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -3949,19 +3939,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 5,
@@ -4021,6 +4011,16 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "referrers": [],
@@ -4052,7 +4052,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 181
+     "ms": 118
     }
    },
    "workflows": [
@@ -4071,16 +4071,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -4140,19 +4130,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 1,
-      "uniques": 1
      },
      {
-      "date": "2026-12-10",
+      "date": "2026-12-23",
       "count": 0,
       "uniques": 0
      },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
      {
       "date": "2026-12-11",
       "count": 0,
@@ -4212,6 +4202,16 @@
       "date": "2026-12-22",
       "count": 2,
       "uniques": 2
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -4243,7 +4243,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 121
+     "ms": 47
     }
    },
    "workflows": [
@@ -4434,7 +4434,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 117
+     "ms": 70
     }
    },
    "workflows": [
@@ -4453,11 +4453,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -4522,14 +4517,14 @@
       "date": "2026-12-23",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -4594,6 +4589,11 @@
       "date": "2026-12-23",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "referrers": [],
@@ -4625,7 +4625,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 107
+     "ms": 56
     }
    },
    "workflows": [
@@ -4681,16 +4681,6 @@
    "traffic": {
     "views": [
      {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
       "date": "2026-12-11",
       "count": 0,
       "uniques": 0
@@ -4747,22 +4737,22 @@
      },
      {
       "date": "2026-12-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
       "count": 0,
       "uniques": 0
      }
     ],
     "clones": [
      {
-      "date": "2026-12-09",
-      "count": 4,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
       "date": "2026-12-11",
       "count": 0,
       "uniques": 0
@@ -4819,6 +4809,16 @@
      },
      {
       "date": "2026-12-22",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-23",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-24",
       "count": 1,
       "uniques": 1
      }
@@ -4858,7 +4858,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 109
+     "ms": 43
     }
    },
    "workflows": [
@@ -5049,7 +5049,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 116
+     "ms": 60
     }
    },
    "workflows": [
@@ -5068,393 +5068,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-12",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-13",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-18",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-22",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 17,
-      "uniques": 11
-     },
-     {
-      "date": "2026-12-12",
-      "count": 3,
-      "uniques": 3
-     },
-     {
-      "date": "2026-12-13",
-      "count": 2,
-      "uniques": 2
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 2,
-      "uniques": 2
-     },
-     {
-      "date": "2026-12-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-17",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-18",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-22",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "referrers": [],
-    "paths": []
-   }
-  },
-  {
-   "repo": {
-    "name": "grandparents-pregnancy-tracker-support",
-    "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support",
-    "description": "Support and privacy pages for the Grandparents Pregnancy Tracker iPhone app",
-    "private": false,
-    "language": "HTML",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 0,
-    "pushedAt": "2026-12-11T03:26:21Z",
-    "createdAt": "2026-11-18T17:56:15Z",
-    "sizeKB": 12
-   },
-   "site": {
-    "url": "https://mediavanity-dev.github.io/grandparents-pregnancy-tracker-support/",
-    "domain": null,
-    "https": true,
-    "buildType": "legacy",
-    "buildStatus": "built",
-    "builtAt": "2026-12-11T03:26:57Z",
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 110
-    }
-   },
-   "workflows": [
-    {
-     "name": "pages-build-deployment",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support/actions/workflows/pages/pages-build-deployment",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "dynamic",
-      "at": "2026-12-11T03:26:22Z",
-      "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support/actions/runs/48705785752"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-12",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-13",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-17",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-18",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-22",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-11",
-      "count": 16,
-      "uniques": 10
-     },
-     {
-      "date": "2026-12-12",
-      "count": 14,
-      "uniques": 9
-     },
-     {
-      "date": "2026-12-13",
-      "count": 4,
-      "uniques": 3
-     },
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-15",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-16",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-17",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-18",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-19",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-20",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-21",
-      "count": 1,
-      "uniques": 1
-     },
-     {
-      "date": "2026-12-22",
-      "count": 0,
-      "uniques": 0
-     }
-    ],
-    "referrers": [],
-    "paths": []
-   }
-  },
-  {
-   "repo": {
-    "name": "spa-log-support",
-    "url": "https://github.com/mediavanity-dev/spa-log-support",
-    "description": "Support and privacy pages",
-    "private": false,
-    "language": "HTML",
-    "stars": 0,
-    "forks": 0,
-    "watchers": 0,
-    "openIssues": 0,
-    "pushedAt": "2026-12-11T02:57:11Z",
-    "createdAt": "2026-11-25T03:24:44Z",
-    "sizeKB": 73
-   },
-   "site": {
-    "url": "https://mediavanity-dev.github.io/spa-log-support/",
-    "domain": null,
-    "https": true,
-    "buildType": "legacy",
-    "buildStatus": "built",
-    "builtAt": "2026-12-11T02:57:46Z",
-    "probe": {
-     "ok": true,
-     "status": 200,
-     "ms": 120
-    }
-   },
-   "workflows": [
-    {
-     "name": "pages-build-deployment",
-     "state": "active",
-     "url": "https://github.com/mediavanity-dev/spa-log-support/actions/workflows/pages/pages-build-deployment",
-     "run": {
-      "status": "completed",
-      "conclusion": "success",
-      "event": "dynamic",
-      "at": "2026-12-11T02:57:12Z",
-      "url": "https://github.com/mediavanity-dev/spa-log-support/actions/runs/48702119315"
-     }
-    }
-   ],
-   "traffic": {
-    "views": [
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -5519,14 +5132,396 @@
       "date": "2026-12-23",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
      {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
+      "count": 17,
+      "uniques": 11
+     },
+     {
+      "date": "2026-12-12",
+      "count": 3,
+      "uniques": 3
+     },
+     {
+      "date": "2026-12-13",
+      "count": 2,
+      "uniques": 2
+     },
+     {
+      "date": "2026-12-14",
       "count": 0,
       "uniques": 0
      },
+     {
+      "date": "2026-12-15",
+      "count": 2,
+      "uniques": 2
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-17",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-18",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 1,
+      "uniques": 1
+     }
+    ],
+    "referrers": [],
+    "paths": []
+   }
+  },
+  {
+   "repo": {
+    "name": "grandparents-pregnancy-tracker-support",
+    "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support",
+    "description": "Support and privacy pages for the Grandparents Pregnancy Tracker iPhone app",
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-12-11T03:26:21Z",
+    "createdAt": "2026-11-18T17:56:15Z",
+    "sizeKB": 12
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/grandparents-pregnancy-tracker-support/",
+    "domain": null,
+    "https": true,
+    "buildType": "legacy",
+    "buildStatus": "built",
+    "builtAt": "2026-12-11T03:26:57Z",
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 51
+    }
+   },
+   "workflows": [
+    {
+     "name": "pages-build-deployment",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support/actions/workflows/pages/pages-build-deployment",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "at": "2026-12-11T03:26:22Z",
+      "url": "https://github.com/mediavanity-dev/grandparents-pregnancy-tracker-support/actions/runs/48705785752"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-12",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-13",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
+     {
+      "date": "2026-12-11",
+      "count": 16,
+      "uniques": 10
+     },
+     {
+      "date": "2026-12-12",
+      "count": 14,
+      "uniques": 9
+     },
+     {
+      "date": "2026-12-13",
+      "count": 4,
+      "uniques": 3
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-17",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-18",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 1,
+      "uniques": 1
+     },
+     {
+      "date": "2026-12-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "referrers": [],
+    "paths": []
+   }
+  },
+  {
+   "repo": {
+    "name": "spa-log-support",
+    "url": "https://github.com/mediavanity-dev/spa-log-support",
+    "description": "Support and privacy pages",
+    "private": false,
+    "language": "HTML",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "openIssues": 0,
+    "pushedAt": "2026-12-11T02:57:11Z",
+    "createdAt": "2026-11-25T03:24:44Z",
+    "sizeKB": 73
+   },
+   "site": {
+    "url": "https://mediavanity-dev.github.io/spa-log-support/",
+    "domain": null,
+    "https": true,
+    "buildType": "legacy",
+    "buildStatus": "built",
+    "builtAt": "2026-12-11T02:57:46Z",
+    "probe": {
+     "ok": true,
+     "status": 200,
+     "ms": 52
+    }
+   },
+   "workflows": [
+    {
+     "name": "pages-build-deployment",
+     "state": "active",
+     "url": "https://github.com/mediavanity-dev/spa-log-support/actions/workflows/pages/pages-build-deployment",
+     "run": {
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "at": "2026-12-11T02:57:12Z",
+      "url": "https://github.com/mediavanity-dev/spa-log-support/actions/runs/48702119315"
+     }
+    }
+   ],
+   "traffic": {
+    "views": [
+     {
+      "date": "2026-12-11",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-12",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-13",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-14",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-15",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-16",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-17",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-18",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-19",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-20",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-21",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-22",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
      {
       "date": "2026-12-11",
       "count": 18,
@@ -5591,6 +5586,11 @@
       "date": "2026-12-23",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "referrers": [],
@@ -5622,7 +5622,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 106
+     "ms": 39
     }
    },
    "workflows": [
@@ -5813,7 +5813,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 112
+     "ms": 46
     }
    },
    "workflows": [
@@ -6004,7 +6004,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 112
+     "ms": 45
     }
    },
    "workflows": [
@@ -6023,16 +6023,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -6092,19 +6082,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
-     }
-    ],
-    "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 1,
-      "uniques": 1
      },
      {
-      "date": "2026-12-10",
+      "date": "2026-12-23",
       "count": 0,
       "uniques": 0
      },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
+     }
+    ],
+    "clones": [
      {
       "date": "2026-12-11",
       "count": 19,
@@ -6164,6 +6154,16 @@
       "date": "2026-12-22",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "referrers": [],
@@ -6195,7 +6195,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 104
+     "ms": 59
     }
    },
    "workflows": [
@@ -6214,16 +6214,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -6283,19 +6273,19 @@
       "date": "2026-12-22",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-09",
-      "count": 0,
-      "uniques": 0
-     },
-     {
-      "date": "2026-12-10",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-11",
       "count": 0,
@@ -6355,6 +6345,16 @@
       "date": "2026-12-22",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-23",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-24",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "referrers": [],
