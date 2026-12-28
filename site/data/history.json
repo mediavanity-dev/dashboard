@@ -559,6 +559,12 @@
    "viewUniques": 0,
    "clones": 23,
    "cloneUniques": 11
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 14,
+   "cloneUniques": 5
   }
  },
  "standards": {
@@ -1127,6 +1133,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "dashboard": {
@@ -1525,6 +1537,12 @@
    "viewUniques": 0,
    "clones": 8,
    "cloneUniques": 4
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 21,
+   "cloneUniques": 8
   }
  },
  "chordshapes": {
@@ -2505,6 +2523,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
+   "cloneUniques": 2
   }
  },
  "OpenWorld": {
@@ -2903,6 +2927,12 @@
    "viewUniques": 1,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "wholeguitar": {
@@ -3651,6 +3681,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "ask-the-potato": {
@@ -4647,6 +4683,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "grandparents-pregnancy-tracker-support": {
@@ -4957,6 +4999,12 @@
    "cloneUniques": 1
   },
   "2026-12-26": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-27": {
    "views": 0,
    "viewUniques": 0,
    "clones": 0,
@@ -5583,6 +5631,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "earthracer-app": {
@@ -6151,6 +6205,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "supervised-driving-log-support": {
@@ -6419,6 +6479,12 @@
    "cloneUniques": 0
   },
   "2026-12-26": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-27": {
    "views": 0,
    "viewUniques": 0,
    "clones": 0,
@@ -6695,6 +6761,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "dementia-day-clock-support": {
@@ -6963,6 +7035,12 @@
    "cloneUniques": 0
   },
   "2026-12-26": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
+  },
+  "2026-12-27": {
    "views": 0,
    "viewUniques": 0,
    "clones": 0,
@@ -7239,6 +7317,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "chord-changes-support": {
@@ -7487,6 +7571,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "singing-key-app": {
@@ -7723,6 +7813,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "sealkeeper-app": {
@@ -8311,6 +8407,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "song-league-app": {
@@ -8621,6 +8723,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "playlist-hub": {
@@ -8773,6 +8881,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-27": {
+   "views": 3,
+   "viewUniques": 1,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "guitar-progressions-app": {
@@ -9047,6 +9161,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "statistics-for-everyone-site": {
@@ -9285,6 +9405,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 4,
+   "cloneUniques": 3
   }
  },
  "guitar-chord-finder": {
@@ -9475,6 +9601,12 @@
    "viewUniques": 0,
    "clones": 9,
    "cloneUniques": 8
+  },
+  "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "chord-changes": {
@@ -9663,8 +9795,8 @@
   "2026-12-27": {
    "views": 0,
    "viewUniques": 0,
-   "clones": 0,
-   "cloneUniques": 0
+   "clones": 28,
+   "cloneUniques": 20
   },
   "2026-12-28": {
    "views": 0,
