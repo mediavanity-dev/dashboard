@@ -1543,6 +1543,12 @@
    "viewUniques": 0,
    "clones": 21,
    "cloneUniques": 8
+  },
+  "2026-12-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 9,
+   "cloneUniques": 5
   }
  },
  "chordshapes": {
@@ -1943,6 +1949,12 @@
    "cloneUniques": 0
   },
   "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
+  },
+  "2026-12-28": {
    "views": 0,
    "viewUniques": 0,
    "clones": 1,
@@ -3333,6 +3345,12 @@
    "cloneUniques": 1
   },
   "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
+  },
+  "2026-12-28": {
    "views": 0,
    "viewUniques": 0,
    "clones": 1,
@@ -5009,6 +5027,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "EarthRacer": {
@@ -5923,6 +5947,12 @@
    "cloneUniques": 1
   },
   "2026-12-27": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
+  },
+  "2026-12-28": {
    "views": 0,
    "viewUniques": 0,
    "clones": 1,
@@ -7323,6 +7353,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "chord-changes-support": {
@@ -7577,6 +7613,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "singing-key-app": {
@@ -8413,6 +8455,12 @@
    "viewUniques": 0,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
+   "cloneUniques": 2
   }
  },
  "song-league-app": {
@@ -8571,6 +8619,12 @@
    "viewUniques": 1,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
+   "cloneUniques": 2
   }
  },
  "playlist-hub-app-site": {
@@ -8887,6 +8941,12 @@
    "viewUniques": 1,
    "clones": 1,
    "cloneUniques": 1
+  },
+  "2026-12-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
+   "cloneUniques": 2
   }
  },
  "guitar-progressions-app": {
@@ -9167,6 +9227,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 1,
+   "cloneUniques": 1
   }
  },
  "statistics-for-everyone-site": {
@@ -9411,6 +9477,12 @@
    "viewUniques": 0,
    "clones": 4,
    "cloneUniques": 3
+  },
+  "2026-12-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 20,
+   "cloneUniques": 15
   }
  },
  "guitar-chord-finder": {
@@ -9509,6 +9581,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 2,
+   "cloneUniques": 1
   }
  },
  "guitar-chord-server": {
@@ -9711,6 +9789,12 @@
    "viewUniques": 0,
    "clones": 0,
    "cloneUniques": 0
+  },
+  "2026-12-28": {
+   "views": 0,
+   "viewUniques": 0,
+   "clones": 0,
+   "cloneUniques": 0
   }
  },
  "who-sees-my-phone-app": {
@@ -9801,8 +9885,8 @@
   "2026-12-28": {
    "views": 0,
    "viewUniques": 0,
-   "clones": 0,
-   "cloneUniques": 0
+   "clones": 1,
+   "cloneUniques": 1
   }
  }
 }

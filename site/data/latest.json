@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T22:49:19.144Z",
+ "generatedAt": "2026-12-29T07:29:53.970Z",
  "owner": {
   "login": "mediavanity-dev",
   "url": "https://github.com/mediavanity-dev",
@@ -17,9 +17,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 1,
-    "pushedAt": "2026-12-28T16:49:39Z",
+    "pushedAt": "2026-12-29T04:29:39Z",
     "createdAt": "2026-10-31T17:03:54Z",
-    "sizeKB": 4185
+    "sizeKB": 4193
    },
    "site": {
     "url": "https://dailygeographer.com/",
@@ -31,7 +31,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 238
+     "ms": 191
     }
    },
    "workflows": [
@@ -91,8 +91,8 @@
       "status": "completed",
       "conclusion": "success",
       "event": "schedule",
-      "at": "2026-12-28T16:42:51Z",
-      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/52339553429"
+      "at": "2026-12-29T04:28:10Z",
+      "url": "https://github.com/mediavanity-dev/dailygeographer/actions/runs/52448911344"
      }
     }
    ],
@@ -256,9 +256,9 @@
     "forks": 0,
     "watchers": 0,
     "openIssues": 0,
-    "pushedAt": "2026-12-28T07:05:51Z",
+    "pushedAt": "2026-12-28T22:49:20Z",
     "createdAt": "2026-11-04T00:14:03Z",
-    "sizeKB": 272
+    "sizeKB": 274
    },
    "site": {
     "url": "https://mediavanity-dev.github.io/dashboard/",
@@ -270,7 +270,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 178
+     "ms": 146
     }
    },
    "workflows": [
@@ -282,18 +282,13 @@
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
-      "at": "2026-12-28T22:48:34Z",
-      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/52402375885"
+      "at": "2026-12-29T07:29:13Z",
+      "url": "https://github.com/mediavanity-dev/dashboard/actions/runs/52473162401"
      }
     }
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -358,14 +353,14 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 1,
-      "uniques": 1
-     },
      {
       "date": "2026-12-15",
       "count": 14,
@@ -430,6 +425,11 @@
       "date": "2026-12-27",
       "count": 21,
       "uniques": 8
+     },
+     {
+      "date": "2026-12-28",
+      "count": 9,
+      "uniques": 5
      }
     ],
     "referrers": [],
@@ -461,7 +461,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 150
+     "ms": 103
     }
    },
    "workflows": [
@@ -480,11 +480,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -549,14 +544,14 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -621,6 +616,11 @@
       "date": "2026-12-27",
       "count": 4,
       "uniques": 3
+     },
+     {
+      "date": "2026-12-28",
+      "count": 20,
+      "uniques": 15
      }
     ],
     "referrers": [],
@@ -658,7 +658,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 146
+     "ms": 289
     }
    },
    "workflows": [
@@ -849,7 +849,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 116
+     "ms": 119
     }
    },
    "workflows": [
@@ -868,11 +868,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -937,14 +932,14 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -1009,6 +1004,11 @@
       "date": "2026-12-27",
       "count": 28,
       "uniques": 20
+     },
+     {
+      "date": "2026-12-28",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -1040,7 +1040,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 108
+     "ms": 205
     }
    },
    "workflows": [
@@ -1059,11 +1059,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -1128,14 +1123,14 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -1200,6 +1195,11 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 2,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -1403,7 +1403,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 179
+     "ms": 205
     }
    },
    "workflows": [
@@ -1662,11 +1662,6 @@
    "traffic": {
     "views": [
      {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
       "date": "2026-12-15",
       "count": 0,
       "uniques": 0
@@ -1730,14 +1725,14 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -1802,6 +1797,11 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "referrers": [
@@ -1839,7 +1839,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 488
+     "ms": 157
     }
    },
    "workflows": [
@@ -2030,7 +2030,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 123
+     "ms": 116
     }
    },
    "workflows": [
@@ -2049,11 +2049,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 4,
@@ -2118,14 +2113,14 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 2,
-      "uniques": 2
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -2190,6 +2185,11 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [
@@ -2248,7 +2248,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 124
+     "ms": 117
     }
    },
    "workflows": [
@@ -2267,11 +2267,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -2336,14 +2331,14 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 2,
@@ -2408,6 +2403,11 @@
       "date": "2026-12-27",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-28",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -2439,7 +2439,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 98
+     "ms": 104
     }
    },
    "workflows": [
@@ -2630,7 +2630,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 128
+     "ms": 109
     }
    },
    "workflows": [
@@ -2821,7 +2821,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 101
+     "ms": 109
     }
    },
    "workflows": [
@@ -3032,11 +3032,6 @@
    "traffic": {
     "views": [
      {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
       "date": "2026-12-15",
       "count": 0,
       "uniques": 0
@@ -3100,14 +3095,14 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -3172,6 +3167,11 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -3209,7 +3209,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 105
+     "ms": 106
     }
    },
    "workflows": [
@@ -3400,7 +3400,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 95
+     "ms": 115
     }
    },
    "workflows": [
@@ -3591,7 +3591,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 88
+     "ms": 111
     }
    },
    "workflows": [
@@ -3610,11 +3610,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 1,
@@ -3679,14 +3674,14 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -3751,6 +3746,11 @@
       "date": "2026-12-27",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-28",
+      "count": 2,
+      "uniques": 2
      }
     ],
     "referrers": [],
@@ -3788,7 +3788,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 93
+     "ms": 108
     }
    },
    "workflows": [
@@ -3979,7 +3979,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 112
+     "ms": 121
     }
    },
    "workflows": [
@@ -3998,11 +3998,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -4067,14 +4062,14 @@
       "date": "2026-12-27",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 36,
@@ -4139,6 +4134,11 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 2,
+      "uniques": 2
      }
     ],
     "referrers": [
@@ -4182,7 +4182,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 111
+     "ms": 99
     }
    },
    "workflows": [
@@ -4201,11 +4201,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-14",
-      "count": 2,
-      "uniques": 1
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -4270,14 +4265,14 @@
       "date": "2026-12-27",
       "count": 3,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 85,
-      "uniques": 40
-     },
      {
       "date": "2026-12-15",
       "count": 70,
@@ -4342,6 +4337,11 @@
       "date": "2026-12-27",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-28",
+      "count": 2,
+      "uniques": 2
      }
     ],
     "referrers": [
@@ -4349,18 +4349,13 @@
       "referrer": "search.brave.com",
       "count": 3,
       "uniques": 1
-     },
-     {
-      "referrer": "github.com",
-      "count": 1,
-      "uniques": 1
      }
     ],
     "paths": [
      {
       "path": "/mediavanity-dev/playlist-hub",
-      "count": 4,
-      "uniques": 2
+      "count": 3,
+      "uniques": 1
      }
     ]
    }
@@ -4647,7 +4642,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 115
+     "ms": 122
     }
    },
    "workflows": [
@@ -4838,7 +4833,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 149
+     "ms": 190
     }
    },
    "workflows": [
@@ -5029,7 +5024,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 107
+     "ms": 113
     }
    },
    "workflows": [
@@ -5048,11 +5043,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -5117,14 +5107,14 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 4,
@@ -5189,6 +5179,11 @@
       "date": "2026-12-27",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-28",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -5220,7 +5215,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 112
+     "ms": 111
     }
    },
    "workflows": [
@@ -5239,11 +5234,6 @@
    ],
    "traffic": {
     "views": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 0,
@@ -5308,14 +5298,14 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 0,
+      "uniques": 0
      }
     ],
     "clones": [
-     {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
      {
       "date": "2026-12-15",
       "count": 26,
@@ -5380,6 +5370,11 @@
       "date": "2026-12-27",
       "count": 1,
       "uniques": 1
+     },
+     {
+      "date": "2026-12-28",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -5411,7 +5406,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 184
+     "ms": 112
     }
    },
    "workflows": [
@@ -5644,7 +5639,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 123
+     "ms": 118
     }
    },
    "workflows": [
@@ -5664,11 +5659,6 @@
    "traffic": {
     "views": [
      {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
       "date": "2026-12-15",
       "count": 0,
       "uniques": 0
@@ -5730,17 +5720,17 @@
      },
      {
       "date": "2026-12-27",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
       "count": 0,
       "uniques": 0
      }
     ],
     "clones": [
      {
-      "date": "2026-12-14",
-      "count": 2,
-      "uniques": 2
-     },
-     {
       "date": "2026-12-15",
       "count": 0,
       "uniques": 0
@@ -5804,6 +5794,11 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -5835,7 +5830,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 115
+     "ms": 104
     }
    },
    "workflows": [
@@ -6026,7 +6021,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 98
+     "ms": 110
     }
    },
    "workflows": [
@@ -6046,11 +6041,6 @@
    "traffic": {
     "views": [
      {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
       "date": "2026-12-15",
       "count": 0,
       "uniques": 0
@@ -6112,17 +6102,17 @@
      },
      {
       "date": "2026-12-27",
+      "count": 0,
+      "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
       "count": 0,
       "uniques": 0
      }
     ],
     "clones": [
      {
-      "date": "2026-12-14",
-      "count": 0,
-      "uniques": 0
-     },
-     {
       "date": "2026-12-15",
       "count": 0,
       "uniques": 0
@@ -6186,6 +6176,11 @@
       "date": "2026-12-27",
       "count": 0,
       "uniques": 0
+     },
+     {
+      "date": "2026-12-28",
+      "count": 1,
+      "uniques": 1
      }
     ],
     "referrers": [],
@@ -6217,7 +6212,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 106
+     "ms": 116
     }
    },
    "workflows": [
@@ -6408,7 +6403,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 275
+     "ms": 107
     }
    },
    "workflows": [
@@ -6599,7 +6594,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 106
+     "ms": 118
     }
    },
    "workflows": [
@@ -6981,7 +6976,7 @@
     "probe": {
      "ok": true,
      "status": 200,
-     "ms": 113
+     "ms": 112
     }
    },
    "workflows": [
@@ -7962,18 +7957,23 @@
      "users": 1,
      "sessions": 1,
      "views": 1
+    },
+    "2026-12-28": {
+     "users": 1,
+     "sessions": 1,
+     "views": 1
     }
    },
    "pages": [
     {
      "name": "/",
-     "count": 29
+     "count": 30
     }
    ],
    "sources": [
     {
      "name": "(direct)",
-     "count": 26
+     "count": 27
     },
     {
      "name": "(not set)",
@@ -7987,7 +7987,7 @@
    "countries": [
     {
      "name": "United States",
-     "count": 14
+     "count": 15
     },
     {
      "name": "Germany",
@@ -8021,7 +8021,7 @@
    "devices": [
     {
      "name": "desktop",
-     "count": 19
+     "count": 20
     },
     {
      "name": "mobile",
